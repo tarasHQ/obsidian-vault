@@ -64,6 +64,18 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 01:10
+	- Tempting. All that anima talk and so on - just not important right now. At all. 
+- ###### 00:51
+	- I start to think LLM shouldn't plan steps.
+- ###### 00:24
+	- Man I want to PMO. Why? To forget myself. The usual. 
+- ###### 00:16 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- This state is where it is decided... not when I'm oversaturated with indulgence or enthusiastic. I want to sleep. I want to lay down even. I want to relax. PMO/Youtube - goes without saying. I still overwhelmed by the scope of work. No hope to finish today. = perfect place to figure out how to find meaning in it. It is somewhere. Just the problem of perception and aim. 
+	- It's just there's many decisions that I can't know to be correct until time is spend and they're implemented. 
+- ###### 00:03
+	- And now I want to sleep...
+	- Barely even touched the thing and now am getting overwhelmed anyway. 
 - ###### 22:13
 	- I don't know. It was intense. And I'm hungry. I hope it wasn't for nothing. 
 - ###### 21:31
