@@ -64,6 +64,20 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 19:32
+	- I'm working, but I'm barely holding up against this chaos. Too many things went into the air...
+- ###### 19:16 | MEANING:🟡 | PRIDE:🙏
+	- Don't know if it's pride or the prayer should be private. So will blur it for now.
+	- This time God didn't gave me an answer, but a feeling instead. I was tempted, but now I'm not, and kinda ready to work. It's not super enthusiastic push. But more like the road is cleaned up enough so I would actually take it. 
+- ###### 19:06
+	- Full scale attack. PMO/Food/Youtube. 
+	- Weird. In the morning I was ready to pray on knees on camera. Now though - I can't even start in the "usual" position.
+- ###### 18:09 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- So - now I forgotten that nauseating feeling of overindulging in sweets, and would really appreciate if I had some more hidden somewhere. Though I got really hungry. That decision to migrate and change the philosophy really required a lot of brain power for the unconscious for some reason. 
+	- But for now it shines with meaning though. For now. Don't know how it'll be after the meal when I get the usual crash.
+- ###### 17:48
+	- Yeah, I guess I can't drop out from quartz because of plugins. Which is locking me into compatibility with upstream. A lot more headache. But I would doubt it's more than integrating changes manually. 
+	- But still it discards a lot of work. And it's painful. But I made a decision and now have to pay for it. Astro would be even worse. 
 - ###### 16:51 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Ok, so the thing is this time it was my bad. They updated main quartz repo, and plugins. I only updated plugins. Seems like embed doesn't work because of this. 
 	- So. I'm kinda stuck. Because I didn't think for some reason that if I go rogue on the main repository - I'll have to go rogue on all their plugins as well. That's is the issue right now. 
