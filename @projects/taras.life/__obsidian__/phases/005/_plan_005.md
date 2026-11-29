@@ -112,7 +112,6 @@ Finalize the phase — meta-reflection on what worked, long-term knowledge extra
 ### Drafted Steps Recommendation
 Draft structure only; exact boundaries and implementation details remain to be discussed in the writing-steps flow. Listed in reverse implementation order to match the phase plan.
 - **06 — Search adoption and Folding integration:** Adopt Search locally, retain the existing engine and page-level index initially, and connect result and preview revealing to Folding.
-- **05 — Popovers and copied content:** Apply author defaults and reveal destinations within each copy, independently of the underlying page.
 The site-wide JavaScript warning remains separate phase work. Syncer comment export is complete and does not need another implementation step. Intermediate milestones may not yet support every Search or popover interaction; implementation order need not dictate release grouping.
 
 ### ~~◉ 04.5 — List indentation guides - IMPLEMENTED~~

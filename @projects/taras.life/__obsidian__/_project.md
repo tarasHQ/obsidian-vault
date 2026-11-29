@@ -46,7 +46,7 @@ GROUP BY true
 			- Sync Options
 				- `last.fm`
 				- `nowplaying.site`
-		- ##### TickTick Schedule
+		- ##### TickTick Schedule %% fold %%
 			- ###### Cron on worker %% fold %%
 				- fetches once per 5 minutes, stores at `KV`(or right away to baking), does baked-in snippet as asset, so it can be read without limits? 
 			- ###### Scheduling database? (LONG TERM) %% fold %%
@@ -65,7 +65,7 @@ GROUP BY true
 		- ###### Anon Login %% fold %%
 			- To make it NOT less secure - you would have to read docs and do some additional work around this.
 			- But it's definitely worth it if those comments is what will give you fuel and meaning to go on. 
-		- ##### Notifications
+		- ##### Notifications %% fold %%
 			- ###### Telegram channel %% fold %%
 				- Comment comes in - bot writes it there. You notified. If people want to like follow social activity on the website (if there will be any), then they can subscribe to that telegram channel as well. 
 			- ###### TG Bot %% fold %%
@@ -85,13 +85,13 @@ GROUP BY true
 			- Like OG or favicon?  
 			- I'm not sure about ALL images, but I can do 8bits of hash suffix to their name. They're unlikely to change too, especially with the same name. It's just if I overuse it - it may be hundreds of megabytes of cached data. On another hand, I don't really overuse images, and on top of webp compression - 100 images would take like 10 megabytes of cache, which is negligible. 
 		- #### Images
-			- ##### Favicon/OpenGraph/Logo
+			- ##### Favicon/OpenGraph/Logo %% fold %%
 				- ###### OpenGraph %% fold %%
 					- No idea whatsoever. 
 				- ###### Logo %% fold %%
 					- Also not sure. Do website first, and then fit logo under styling
 					- You can use that Dore's painting + LLM to have some variations? 
-			- ##### Async loading
+			- ##### Async loading %% fold %%
 				- ###### Loading %% fold %%
 					- Notes
 						- Issue isn't as much about the size (until it's extreme, which it won't be), but about the response delays. Like current page with only 4 images for inspiration would probably be 200-300kb optimized. Which takes some time for cloudflare. I don't know how it works, but in my tests there's is significant difference. 
@@ -145,7 +145,7 @@ GROUP BY true
 		- Revisit showing or hiding the mobile top bar based on scrolling; the current sticky bar is deliberately simpler.
 	- ###### JavaScript-required warning %% fold %%
 		- Show a warning when JavaScript is unavailable, explaining that the website requires JavaScript to work. This is a separate future feature, not an Explorer-specific no-JavaScript fallback.
-	- ##### Buttons
+	- ##### Buttons %% fold %%
 		- ###### Up/Down Floating Block %% fold %%
 			- On bottom right. Scrolls up/down. Especially useful if you'll have that planned navigation on top of the page.
 		- ###### Download .md or .pdf + copy .md + get link to page %% fold %%

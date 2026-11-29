@@ -64,6 +64,22 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 16:51 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Ok, so the thing is this time it was my bad. They updated main quartz repo, and plugins. I only updated plugins. Seems like embed doesn't work because of this. 
+	- So. I'm kinda stuck. Because I didn't think for some reason that if I go rogue on the main repository - I'll have to go rogue on all their plugins as well. That's is the issue right now. 
+	- So now it's basically really hints to revert back and play by their rules OR just go away on astro and play by your rules. I just don't know if I have it in me to spend another month on this... like for how long I need to delay this publicity...
+	- Ok. I'll stay. I just can't start this from the scratch... Just can't. I will never finish. 
+- ###### 16:41
+	- What's interesting in states like this I don't want to pray. Which says a lot about how pride is involved. I think I can figure it out on my own. Yeah...  Sure. ]
+	- I need to eat. 
+- ###### 16:23 | MEANING:🟡 | PRIDE:👑
+	- It's just lies upon lies. We have excalidraw support - but it's awful. We have canvas support - but it's awful. It's easy to setup and configure, but beyond the very restricted and specific flow - it's PIA to setup and configure. And also everything is vibecoded, because one can see how there's lots and lots of commits are done across the quartz itself and plugins with like minutes between them. I hate it, man I hate it. 
+	- I invested a lot of time in this false promise, and that makes me angry, because I'm kinda stuck. Should I start from the scratch on astro and do it properly myself but spend like another month doing it OR should I continue this path, and somehow detach from the emotions and just get the job done. 
+		- What would I redo? Well, plugin would need to be rewritten. And then also I'll have to implement lots of things myself. Yeah, thinking about the scope of those things, it would really take a month. But like it may take a month to finish it in the current state.
+- ###### 15:41
+	- I think I might need to write my own quartz syncer plugin. Current one is the source of a lot of contempt.
+	- Also missed a planned power outage. 2.5 hours. Issues accumulate. It's this damn Quartz. I love those people for bootstrap, but it's damn PIA that I will have to gradually rewrite anyway. Really fucks with the spirit. 
+		- Embedded pages aren't working as well. 
 - ###### 15:06
 	- Too bright though. Distracting. An hour or two till sunset. 
 	- The issue is that quartz started getting repo attention out of nowhere. And I went rogue on it, so there's some work there to manually integrate some features into current repo. That makes me a bit discouraged.
