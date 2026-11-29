@@ -64,8 +64,37 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 21:31
+	- This can't continue anymore. 
+	- **Talking with the Discouragement**
+		- Why you're resisting? Who are you? 
+			- I'm the soul, the king, spirit, bird. 
+		- Why you're resisting?
+			- It's too much. Many many snakes. And then what if those updates will harm us? What 
+- ###### 21:18 | MEANING:🔴 | PRIDE:🤷‍♂️
+	- Two hours ago I was done with the meal. And I still didn't start the work. It's just wrong on so many levels. For fuck sake how to deal with this damn thing. Like I start, and then 50 branches of action show up and I just lose my grip on reality. Insanely demoralizing because it's the same damn things that tortured me before.
+- ###### 20:26
+	- Maybe that's how undifferentiated feeling function works? I feel overwhelmed, but complexity of each task is absolutely manageable, but because I feel overwhelmed - I can't get rid of it. Or solve it or whatever. 
+	- That guy from Eternalised channel said that sometimes one can act as if on of those great masculine archetypes. What if I need to act right now? If I'm paralyzed by the snake - like basilisk from Harry Potter - you have to be possessed by the Warrior archetype to venture deep into its lair and kill it. 
+	- Man it's scary? Why these damn simple tasks are so full of friction? I'm so tired of this pattern of behavior. Yes it's a bit hard - you split it in like 5-10 steps and do it one by one instead of all at once. That's all there is to it. 
+- ###### 20:15
+	- Ok, you're discouraged. It's not you. Someone is discouraged and tries to take the wheel.
+	- This is a pattern of behavior. Overwhelming and unpredictable complexity = full scale retreat. 
+- ###### 20:08
+	- Man... meaningless hits hard. Every line of defense is just vaporized by it without any resistance whatsoever. 
+	- And like I'm aware that ego is weak and I must control it but I just want to give up and indulge. 
+	- Well, at least I can let it talk
+	- **Indulgence-ban Opposition**
+		- With PMO - 
+		- With youtube - 
+		- hm...
+		- There's honestly no good arguments right now. Because documented experience debunks all of those that could've been used here. 
+	- I'm just really anxious about the progress. Like there's so much to do... How many months it'll take to reach the state I would consider "good to publish"?
+- ###### 19:49
+	- So much for the full commitment. Thinking about giving up already. 
 - ###### 19:32
 	- I'm working, but I'm barely holding up against this chaos. Too many things went into the air...
+	- ==But I must also lock down that this whole quartz-hate situation comes from bad sides of my personality==, simple as that. Yeah, it's not as good as I would've like, but it feels like it's a projection of inner struggle to do everything properly. And at the same time I'm achieving nothing. Hopefully I won't forget that when I'll get frustrated next time. 
 - ###### 19:16 | MEANING:🟡 | PRIDE:🙏
 	- Don't know if it's pride or the prayer should be private. So will blur it for now.
 	- This time God didn't gave me an answer, but a feeling instead. I was tempted, but now I'm not, and kinda ready to work. It's not super enthusiastic push. But more like the road is cleaned up enough so I would actually take it. 
