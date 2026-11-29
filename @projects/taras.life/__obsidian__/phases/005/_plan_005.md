@@ -118,10 +118,10 @@ The site-wide JavaScript warning remains separate phase work. Syncer comment exp
 ### ~~◉ 04.5 — List indentation guides - IMPLEMENTED~~
 %%Clickable guides follow each list item's foldable content and close the parent fold; the arrow remains available to reopen it. Guides start after the full parent label, including wrapped labels. The developer accepted the appearance and interaction; automated checks have not been confirmed in this task.%%
 
-### ◎ [04 - Visible comments and marker defaults](./steps/04-visible-comments-and-marker-defaults.md) - READY
-Render ordinary Obsidian comments as styled inline-formatted content and interpret supported `%% fold %%` markers as initially closed folds.
+### ◉ ~~[04 - Visible comments and marker defaults](./steps/04-visible-comments-and-marker-defaults.md) - IMPLEMENTED~~
+%%Render ordinary Obsidian comments as styled inline-formatted content and interpret supported `%% fold %%` markers as initially closed folds.%%
 
-### ~~◉ [03 - Navigation and reveal](./steps/03-navigation-and-reveal.md) - IMPLEMENTED~~
+### ◉ ~~[03 - Navigation and reveal](./steps/03-navigation-and-reveal.md) - IMPLEMENTED~~
 %%Made closed folds available to native browser Find and revealed destination ancestors during fragment navigation while preserving existing history behavior. The developer confirmed checks, browser behavior, and print preview were a go; marker defaults and their initialization remain later work.%%
 
 ### ◉ ~~[02 - General Folding](./steps/02-general-folding.md) - IMPLEMENTED~~

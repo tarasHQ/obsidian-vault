@@ -191,16 +191,11 @@ GROUP BY true
 - ---
 - ### 02 Basic Functionality
 	- **Ideas**
-		- ##### Collapsible list and headings
-			- ###### `%% fold %%` Parsing %% fold %%
-				- to preserve collapsed states and also to NOT have those markers
-			- ###### Folding logic %% fold %%
-				- create one. there's none. Since the plugin you will use foldings a lot, which means without them - there will be huge walls of text on website. Which is suboptimal, obviously.
 		- Widgets ideas
 		- Pages category of ideas
 		- scroll restoration
-		- Non-phased, in parallel
-			- selective refactoring in parallel
+		- ###### Relative Links
+			- dataview queries are broken. Maybe something else too. Need to redo dataview queries to dataview js probably. with some id. and style either in dataviewjs or, more likely, through quartz's css. 
 		- Minor fixes
 			- Size of menu button to iOS safari buttons size
 			- Make menu button transparent maybe even glass like from iOS
