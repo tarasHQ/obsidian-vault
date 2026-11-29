@@ -64,13 +64,60 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 22:13
+	- I don't know. It was intense. And I'm hungry. I hope it wasn't for nothing. 
 - ###### 21:31
 	- This can't continue anymore. 
-	- **Talking with the Discouragement**
+	- **Talking with the Discouragement** %% fold %%
 		- Why you're resisting? Who are you? 
-			- I'm the soul, the king, spirit, bird. 
+			- I'm the soul, the king, spirit, a bird, a fish.
 		- Why you're resisting?
-			- It's too much. Many many snakes. And then what if those updates will harm us? What 
+			- It's too much. Many many snakes. And then what if those updates will harm us? What if it'll be a major PIA to maintain? What if you will never finish this project? 
+		- Ok, let's calm down. . Now. Can we avoid it? 
+			- No. We'll have to face it sooner or later. 
+		- Good. You see that. I understand the issue, but if you don't face it - you will struggle even more. Do you see this point?
+			- Not really. Because we can PMO and then watch youtube for awhile. And then the problem might solve itself. 
+		- Look, we did this many times now. It didn't solve itself. 
+			- But I don't know what to do. There's too many things to do. Too many. And all of them are uncertain. 
+		- I see kinda old crying guy, white hair. Short. Simply clothed. Like peasant. But clean. Crouched down. Giving up.
+		- I see/try to comfort him. Put my hand on his back. we get progressively bigger for some reason.
+		- Ok, let's try to talk again. Is you are kid or an old man?
+			- Old man. 
+		- Ok, then you supposed to have wisdom to go through this. Do you? 
+			- Yeah, like we just split the task, create a phase. Then each step is discussed and locked down scope for an digestible step.  No more uncertainty, because we don't need to keep everything in the head. 
+		- What else is troubles you?
+			- Not enough time today. It'll overlap with tomorrow. And then also you have that thing tomorrow where you'll need to help a guy from the old job. It's distracting since it can take lots of time. 
+		- Look, that is coming our way period. We can't do anything about it. But we have today. Can we give our best right now? 
+			- Meal is soon, maybe that first? And then we'll do a sprint till the sleep?
+		- Wait. Who's angry now?
+			- I just want to crush everything. Blow the whole world up, and then blow our brains out at the end of it. Fucking hate all of it. Damn misery and struggle, I wish we would die and not fucking waste the life on this BS. Like what now - we have to like sit down as in kindergarten so an adult will have a talk with us? Who the fuck are you to have the talk with us? Why the fuck you have a say and we don't? Go fuck yourself. 
+			- I wish I could've kill you. Just fucking tired of this BS. We do one stop forward, and then fucking 1 mile tall wall comes out of nowhere to make the next step. Fucking full of it. It's just fucking BS. B.S. 
+			- And now we will eat yeah? Because we're so damn hugry? Because we worked so productively. For fuck sake. This damn mistakes too. Fuck them. Fuck everyone. Let it burn in suffering. Everyone should burn. Whole world should burn. 
+			- And what now, you will say something fucking wise? And I will be civilized? Yeah? you think so? Fuck you. 
+		- What do you want? 
+			- These fucking recordings. They're so damn useless. And no one watches them. Why the fuck we should care about it? Why we should care about anything? Why we just disable this fucking blockers. And relax? There's games, there's movies. Anything but these fucking infinite projects. I'm so fucking tired of it. I'm TIRED of it. Fucking one failure after another. For years after years. 
+			- And barely we figured out what to do - fucking recordings now. For fuck sake. Absolute BS. 
+			- I want to fucking burn all of it. I wish drive will get corrupted and everything will be lost. This is fucking prison. 
+		- Hm... what about...
+			- What about what? What you think you can say here that will fix it? It's just BS life. There's nothing that justifies this misery. Why the fuck you're wasting your breath trying to manipulate us that this shit is worth something?
+		- Ok, that's enough.  What do you suggest? Play games and jerkoff - and where it'll lead us? Are you so dumb that can't remember yesterday? Whole fucking day burned away, and for what? 
+			- I perfectly remember yesterday. We watched some games on streams, and we had fun. It was thousand times interesting that the BS you want to do.
+		- Ok, fair enough, we had fun. But do you truly believe that this torture will stop if we'll watch it today? And tomorrow. And jerkoff in-between. 
+			- Nah, this shit won't end. And obviously you're not ready to off yourself. So I'm not really seeing the way out. 
+		- I'll give you both a vision. Imagine the website is done, like we like - properly. Then you post on some subreddits, maybe somewhere on discord too. Imagine you'll have some views on videos. Comments. 
+		- I know it's a bit of a leap of faith. But you all know how it charges us when people are there?
+			- And what if people won't be there? 
+			- You think you're so smart that you'll figure out to have some core base, but what if you won't? Then what? Not only you will be this miserable pile of shit, but also the whole world will turn away from you. Then what? 
+		- Whole world already is turning away from us. Like your idea of offing ourselves isn't as far as you say, and you know it. We're in the corner and there's nothing else to do. If there will be no people - then well, play games, jerk off, eat sweets and indulge till the getting is good, and when it'll cease to be good - there's many ways out of this life. 
+			- True. 
+			- But this damn food too. We're hungry. If we start now - in 1-2 hours it'll be just a mess. If it won't be right away. And what if the food will distract us so we won't be able to start again? 
+		- Nah, I think it's fine. Look, the old guy lost his spirit, but we figured out that we need just a mechanical procedure. We have it now. 
+		- 1. We'll finalize this folding phase, create a new one, and break this complex task into multiple ones. 
+		- 2. While we'll discuss with llm - in parallel we'll upload recordings. You know they're muxed and all they need is to just upload->put a name->publish. You don't have to spend an hour on it. Only rule here is to just keep recording.
+		- 3. And we'll then start the migration. Good thing is that most of the code is written. All we have to do is discuss high level wrappers, and place the already proven functionality inside of those. That's it. 
+		- So are we good guys? Are we aligned in out goals?
+			- Anger: I wouldn't say aligned, but what fucking choice do we have, we're in the corner. 
+			- Old guy: Yes, it's tough and hope is absent. But doing something is better than doing nothing. If we have to push the damn rock up the mountain - then we push the damn rock up the mountain. 
 - ###### 21:18 | MEANING:🔴 | PRIDE:🤷‍♂️
 	- Two hours ago I was done with the meal. And I still didn't start the work. It's just wrong on so many levels. For fuck sake how to deal with this damn thing. Like I start, and then 50 branches of action show up and I just lose my grip on reality. Insanely demoralizing because it's the same damn things that tortured me before.
 - ###### 20:26
