@@ -10,32 +10,6 @@ journal-date: 2026-11-30
 ---
 
 ```meta-bind-button
-label: Remove Morning Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### MORNING CHECKLIST
-    - [ ] Air out the room %%lower oxygen levels and may affect you, triphasic breathing if you're cold%%
-    - [ ] Day scene
-    - [ ] Check webcam (exposure)
-    - [ ] Check IP cam (quality, delay)
-        - [ ] Reconnect to reset delay
-        - [ ] Disable sleep blur
-    - [ ] Check all elements are present on the canvas
-    - [ ] Check TickTick schedule 
-        - [ ] correct day, scheduled, scaled
-        - [ ] red "now" line is there
-    - [ ] Start stager timer
-    - Obsidian
-        - [ ] Reload.
-        - [ ] Fill Context block.
-        - [ ] Split down. Have ~10 lines of time log.
-
-```meta-bind-button
 label: Remove Night Checklist
 style: default
 icon: trash-2
@@ -73,15 +47,6 @@ OVERVIEW_FOR_VIDEO
 
 ---
 
->[!tldr] CONTEX
->Sleep Duration - **0:00**
-> 
->Time Spent in Bed - **TODO**
-> 
->Approx. Compensation of Dreams - **TODO**
-
----
-
 ## CREATED ARTIFACTS
 - 
 
@@ -90,42 +55,9 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- 
-==REPEAT The Project is dead. Website is priority. Stay in tension by avoiding indulgence==
-
----
-
-## DREAMS
-%%Don't fix errors to make it low-friction%%
-### Read First
-- **WRITE THEM DOWN**. if you don't want to analyze them - the best next thing is to just write them down and re-live while you're doing so. This increases their effectiveness.
-- **Goal** of the dream isn't only to show you the answer, but also to give meaning to the answer through the story. Peterson's "story" from his Maps of Meaning work. 
-- Not all dreams will **click**.  As LLM put it - drill-sergeant's dream isn't supposed to give me chills. 
-### Tips
-- `First sentence and last sentence - where the dream is directed?`
-- `Ignore mistakes, formatting, structure, goal is to capture the raw fleeting dream without being distracted by all of it`
-- `What you feel when you go/are there in real life?
-- `If it's unreachable/unknown - how would you feel being there in real life?`
-- `Is feeling positive/negative?`
-- `Why would dream use this location/environment and not other ones?`
-- `Why that figure there, how situation would unfold without that figure?`
-- `Is it positive or negative figure, how you feel about them, which emotions comes up? `
-- `Can it be the Shadow, or the Anima?`
-- `Is it internal representation or external relationships?`
-- `If there's particularly rememberable scenes - analyze why they're rememberable, what's their charge, what's so valuable in them, what they're hinting on? `
-- `How it starts and how it ends establishes the direction/tendency of the dream which gives another perspective on it.`
-- `Direction is overlapping with compensation, but you should focus on positive/negative property`
-- `Aftertaste of the dream. Feeling about the dream as a whole.`
-- `Your ego was one-sided recently - where/when it might've been like that?`
-- `If dream is repeatable - then there's reoccuring tendency to behave in a certain manner - find it, look in the past for a pattern, not a one-off fluke`
-- `Which type of compensation is present? Does it inspire you? Does it deflate over-inflated ego? or does it confronts wrong actions/attitude by showing dreams into opposite direction?`
-- `Keep remembering that it shows you blind spots, so the answer isn't what's obvious, because you already see it. You must approach compensation from unexpected angle. `
-
-### Dream #1 - NAME
-
-
-
-
-
-
-
+- ###### 12:06
+	- Interesting that I'm starting to have these anger issues. Like now I again feel like burning the whole damn earth to the ground. 
+	- Need to discharge this state. It's impossible to work when I want to just fucking destroy everything. 
+- ###### 11:53 | MEANING:🔴 | PRIDE:👑
+	- Great way to start a day by having more issues with this damn vibecoded livesync plugin. Like just simply out of nowhere a file got corrupted and then by "a fix" - they removed like 20 files from my projects directory (important ones). If I didn't have git - I would've lost them. Fucking hell. It's PIA to move to something else though. But still it's damn frustrating. Why such a great idea had to be done in such an awful manner. 
+	- And turns out the initial issue wasn't fixed. 
