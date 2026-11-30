@@ -8,37 +8,6 @@ journal-date: 2026-11-29
 ```
 
 ---
-
-```meta-bind-button
-label: Remove Night Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### NIGHT CHECKLIST
-	- [x] Check audio delay to webcam
-	- [x] Check TickTick schedule (correct day, scheduled)
-	- [x] Set time of next sleep for stager timer.
-	- Obsidian
-		- [x] Write overview of the current day
-		- [ ] Create journal for the next day
-		- [ ] Make sure all day's reflections are linked artifacts
-		- [ ] Delete Dream Analysis block if empty
-		- [ ] Delete other blocks if empty
-	- [ ] Night scene
-	- [ ] Check IP cam (quality, delay)
-		- [ ] Enable sleep blur
-	- [ ] monitor OFF (seems like keeping on makes him die faster)
-	- Cat
-		- [ ] Clean up cat's litter box
-		- [ ] Food + plate is in my room at the shelf 
-			%%(to feed right away and not be distracted by her)%%
-	- [ ] Make sure there's tomorrow's food out of the freezer.
-
----
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
 ## OVERVIEW
@@ -50,6 +19,8 @@ Supposed to be full commitment. Ended up just "one more" day. Full of struggle, 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 04:33 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Got a bit of speed towards the end. Produced some meaning. Not much, but I'll take it. 
 - ###### 03:40
 	- And also if this website idea won't work... the sheer devastation that it'll cause - hard to imagine. I may just fall off from the life for months. 
 	- Again death in visions. Is there really a way out. It's fun to joke - but it would be indeed miracle, as an event that has chances of happening that are approaching zero. 
