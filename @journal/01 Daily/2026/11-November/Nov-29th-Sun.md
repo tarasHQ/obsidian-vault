@@ -64,6 +64,18 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 03:31
+	- Man... if I'll manage to pull the whole thing off and get out from this misery - there'll be a real Bible-kind miracle in my life. 
+- ###### 03:22
+	- I think about those last 4 videos with 0 views. And maybe that's exactly what I need. Public record, but without dependency on being "watched". To achieve something first on my own without people, which is a real challenge that should be, theoretically, beneficial for my psyche. 
+- ###### 03:18 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Managed to push through today. But damn it's so full of friction it's insane. 
+- ###### 02:34 | MEANING:🟡
+	- And now all out of sudden - the Anima point in relation to PMO is now meaningful. Insane how significantly a bit of meaning can change the perspective. 
+- ###### 02:29
+	- Music gave the meaning back, a bit, and specific music too. Is this a thing? Maybe I just get bored? Or there's something alive? Well, obviously there's something alive in this kind of shamanic-ritual-performance-music-whatever it is. 
+- ###### 02:09 | MEANING:🔴
+	- The most fucked up thing is that will all that excessive indulgence - I had enthusiasm to work. Without - I'm just dead. So not only it's not engaging, but also it's pretty punishing. Which is sad. 
 - ###### 01:10
 	- Tempting. All that anima talk and so on - just not important right now. At all. 
 - ###### 00:51
