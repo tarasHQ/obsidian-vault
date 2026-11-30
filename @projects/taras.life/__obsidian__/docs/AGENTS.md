@@ -61,7 +61,7 @@ Personal blog built with **Quartz 5.3.1**, configured for **Cloudflare Workers**
 - **Code**: `Shiki (rehype-pretty-code)` for build-time syntax highlighting.
 - **Search**: `FlexSearch`. Notes: index built at compile time, queried in-browser.
 - **Images**: `sharp`. Notes: resizing and OG image generation.
-- **Fonts**: the current config inherits Quartz's Google Fonts defaults; the site theme remains to be migrated.
+- **Fonts**: site font files are checked in under `quartz/static/fonts/`; Quartz's theme and built-in Fonts settings use local fonts. Site-owned font styles live in `custom-features/styling/` and are imported through `quartz/styles/custom.scss`.
 
 **Delivery**
 

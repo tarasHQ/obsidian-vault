@@ -19,11 +19,11 @@ action:
   file: _static/scripts/meta-bind/journal-remove-checklist.js
 ```
 - ##### NIGHT CHECKLIST
-	- [ ] Check audio delay to webcam
-	- [ ] Check TickTick schedule (correct day, scheduled)
-	- [ ] Set time of next sleep for stager timer.
+	- [x] Check audio delay to webcam
+	- [x] Check TickTick schedule (correct day, scheduled)
+	- [x] Set time of next sleep for stager timer.
 	- Obsidian
-		- [ ] Write overview of the current day
+		- [x] Write overview of the current day
 		- [ ] Create journal for the next day
 		- [ ] Make sure all day's reflections are linked artifacts
 		- [ ] Delete Dream Analysis block if empty
@@ -43,27 +43,16 @@ action:
 
 ## OVERVIEW
 %%Block to easily skim through journal entries and remember/identify which day it is based on key things that happened%%
-OVERVIEW_FOR_VIDEO
-
----
-
->[!tldr] CONTEX
->Sleep Duration - **0:00**
-> 
->Time Spent in Bed - **TODO**
-> 
->Approx. Compensation of Dreams - **TODO**
-
----
-
-## CREATED ARTIFACTS
-- 
+Supposed to be full commitment. Ended up just "one more" day. Full of struggle, friction and resistance. Didn't indulge. Worked. But at what cost? 
 
 ---
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 03:40
+	- And also if this website idea won't work... the sheer devastation that it'll cause - hard to imagine. I may just fall off from the life for months. 
+	- Again death in visions. Is there really a way out. It's fun to joke - but it would be indeed miracle, as an event that has chances of happening that are approaching zero. 
 - ###### 03:31
 	- Man... if I'll manage to pull the whole thing off and get out from this misery - there'll be a real Bible-kind miracle in my life. 
 - ###### 03:22
