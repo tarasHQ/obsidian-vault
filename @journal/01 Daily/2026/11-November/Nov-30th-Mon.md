@@ -55,6 +55,11 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 14:44
+- ###### 14:31 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- ###### 🪁 The Puer Aeternus:
+		- Is it my life now? Like that? No engagement, no joy, just work as a robot? 
+	- 
 - ###### 12:06
 	- Interesting that I'm starting to have these anger issues. Like now I again feel like burning the whole damn earth to the ground. 
 	- Need to discharge this state. It's impossible to work when I want to just fucking destroy everything. 
