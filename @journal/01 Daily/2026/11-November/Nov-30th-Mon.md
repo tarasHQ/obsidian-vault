@@ -55,11 +55,17 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- ###### 14:44
+- ###### 17:11
+	- Didn't ate when should've, and now there's an "emergency power outage" that can last from like 15 minutes to 6 hours... so yeah..
+	- But at this point I'm getting kinda scared of the first meal because of that absolutely devastating crash it brings.
+- ###### 16:02 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Even highly dopaminergic pop music sometimes brings the spirit up. Which is interesting.
+	- Also about that aggression - that libido, is additional source of energy that is not integrated hence used destructively/unproductively. Imagine if all of that would flow into something creative? 
 - ###### 14:31 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- ###### 🪁 The Puer Aeternus:
 		- Is it my life now? Like that? No engagement, no joy, just work as a robot? 
-	- 
+	- No, it's not. It's just a period where we need to push this fast but with proper quality. Besides that you can play with cat. You have meals when we watch different interesting lectures. You can watch a few clips. Listen to music. Read. This doesn't look like a robot's life.
+	- But yeah - the next week will suck, for sure. BUT - you also know that if you look low-enough, there's much meaning to be found. And also many things to be curious about. So that's for sure not the life you think it is. Just look low enough. 
 - ###### 12:06
 	- Interesting that I'm starting to have these anger issues. Like now I again feel like burning the whole damn earth to the ground. 
 	- Need to discharge this state. It's impossible to work when I want to just fucking destroy everything. 
