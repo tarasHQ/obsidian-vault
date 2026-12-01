@@ -47,14 +47,30 @@ OVERVIEW_FOR_VIDEO
 
 ---
 
-## CREATED ARTIFACTS
-- 
-
----
-
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 04:03
+	- What can I do to not be angry? 
+- ###### 03:50
+	- Man this shit makes me angry. I just can't control the damn thing. "batteries included" my ass. Why this damn thing had to be vibecoded. Like it's just plain BS. Even with tests on windows - they just don't care that they run. Minimal fixes, but nah, "when people fork our repo - they are forbidden to use it on windows". Man it makes me mad. Like I know it's not intended like that, but every time I interact with quartz, it feels like someone spits in my face. 
+	- And I hate quartz even more because how it makes me feel. This anger and resentment is super toxic and wasteful. But I just can't ignore it. Especially when another vibecoded livesync plugin also gives me headache. Like if money is the problem - make the damn thing paid. But instead it's like neither paid and good, nor free and good. Hate hate hate. 
+	- And recent commit man... years passed since quartz was published. And now we get a release that "we'll publish obsidian notes to more closely match original note" - thanks, only a few years was needed to figure out that publishing tool for obsidian users should preserve formatting of original notes. Like how it's not spitting into the face of users and saying "I don't care"? 
+	- This feeling is super toxic, but I just can't get rid of it. Because like ok - there's a dozen of critical bugs by this time that I workaround. How many more will be introduced with more vibecoded updates/fixes? Like I do a lot of work to be able to keep up with upstream repo. But like in normal world it would be considered good, but instead I'm afraid that it'll make more harm where I'll have to constantly work around this BS. 
+- ###### 02:12 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Another thing is that for some reason after those biblical lectures it's a bit hard to get back to the work. 
+		- Let's reflect. I definitely don't need to sleep or rest. So it's not tiredness. 
+		- Can I say it's just scary? Because of those issues with vibecoded repos. 
+		- Look you must stop focusing so much on vibecoding. People were writing poor code before the AI - so you want to say you wouldn't be angry at them if they had the same mistake? 
+			- Fair point. Ok.
+		- So how do we approach it? 
+			- Quartz syncer. Updated infrequently. Create a new branch with latest version. Enable comments(including pulling up attached file link in comments) + avif. See if that fixes the bug. If not - fix it. And you're done. 
+- ###### 02:04
+	- Had a big nap. 4-5 hours? Will mess my schedule, but oh well. I start to think I need those more than normal schedule. Why? 
+		- On the front of the issue - all those my inner fights are minor. 
+		- But it seems like in the background - there's full blown war going on that is extremely draining. Because staying not negative - is a non-stop fight, working through the whole multitude of issues on the website with no hope that it will end - is an extremely hard thing to do. Not falling into indulgence which in this context pops up every 5 minutes.
+		- Maybe those are fights I don't give enough credit to? 
+		- Peterson once said on depression, or maybe generally. Don't remember exactly, but it was along the lines that people don't clean up a room that had to be cleaned up 20 years ago - not because they're lazy, but because that act stirs the nest of wasps, and all chaos comes pouring through. Like why I'm so useless, where I went wrong in my life, how lost am I, what are the chances that it won't end up being another 20 years old pile of "need to clean this up", and how to not make it as such. 
 - ###### 17:57
 	- another PIA bug in quartz. 
 	- One good thing about vibecoding with this obvious bugs - is that at least it gives me minimal chance to survive among those software engineers. Like they're lightyears more experienced, but they just don't want to think through things. Not all of them, obviously, and against those I'm fucked. But at least there's chance to land some punches in this fight. 

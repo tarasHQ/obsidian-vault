@@ -69,6 +69,7 @@ I'm just angry. If I would been able to have a wish, anything I want, I would wi
 	- At least I got out from that destructive state. Now I can eat. Then think. Don't know what to do next though. I'm pretty sure that the phase isn't doable for today...
 - ###### 21:47
 	- There's something to this scene. Especially embedded into the "clip" or "ritual". 
+	- 
 	- I don't know what.  But at least I'll lock it down here. Maybe it'll make me think a bit more unconsciously on this topic.
 	- ![[./_attachments/Nov-16th-Mon-20261116214732730000.avif|695]]
 - ###### 21:05
