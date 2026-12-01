@@ -50,8 +50,19 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 23:36
+	- Researching more about search packages I can integrate. Not sure for now. 
+- ###### 22:59 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Movement reduced. Checking multiple things in parallel, getting paralyzed a bit. Search plugin is not really there, honestly. So I'm thinking about whether it's worth to bite the bullet and add new search - which can be pretty big PIA to do. 
+		- But you know, the issue is that I search "the anima", for example to get all anima references from the page, and instead it shows me a page with highlighted "the", and also there's too little results. Obsidian finds like 20 files with exactly the Anima mentioning. While Quartz' search finds only a few pages. The rest is animation/animal/etc. So that won't work either. 
+			- ![[_attachments/Dec-1st-Tue-20261201230126821000.avif|414]]
+		- But I think if I make it so people can use it comfortably my website - search is potentially the strongest thing. Like one possible path would be if someone liked my dream analysis and got inspired and wanted to check how I work with the anima symbolism in my dreams. So yeah. Million of cases like that one - and this search doesn't cover one. 
+		- So I guess I have to do it properly right now. 
+- ###### 21:55
+	- This time I'm not really discouraged. I probably will get sleepy. Coffee has this effect on me. But like I'm fine to continue. 
 - ###### 20:26 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Phew. Done. That idea with post-meal naps aren't as bad now. Did a nice stretch of work. For sure can sleep for a few hours after this one. 
+	- Yeah, Peterson was right(surprise-surprise) about that positive emotion mostly tied to progress towards the goal. Did a big step, finalized it now completely - and have positive emotions. Won't say super hopeful, because a lot still left to do. But like I'm moving with the speed at which I can say that the effort is worth it.
 - ###### 19:53 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Getting really hungry. 6hours after waking up. Focused work. Cold as hell too. Need to include that for energy expenditure calculations 
 - ###### 17:29
