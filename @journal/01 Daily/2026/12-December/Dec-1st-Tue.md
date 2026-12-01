@@ -50,8 +50,13 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 20:26 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Phew. Done. That idea with post-meal naps aren't as bad now. Did a nice stretch of work. For sure can sleep for a few hours after this one. 
+- ###### 19:53 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Getting really hungry. 6hours after waking up. Focused work. Cold as hell too. Need to include that for energy expenditure calculations 
 - ###### 17:29
-	- Ok, I can't work on this pace for now. 
+	- Ok, I can't work on this pace for now. Nah, I can finish foldings. Then I'll see. 
+	- Tried to research a bit. Got free trial offer. Though I'm getting kinda hungry. But I'll finish the last bug with foldings, and then will go eat. To not come back to this anymore. 
 - ###### 17:01
 	- **Optimizing LLM subscription usage**
 		- There may be one optimization for optimizing usage of subscription. On hourly basis to have some automated script that runs a minimal query just to keep the usage. 
