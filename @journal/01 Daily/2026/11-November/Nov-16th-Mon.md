@@ -70,7 +70,7 @@ I'm just angry. If I would been able to have a wish, anything I want, I would wi
 - ###### 21:47
 	- There's something to this scene. Especially embedded into the "clip" or "ritual". 
 	- I don't know what.  But at least I'll lock it down here. Maybe it'll make me think a bit more unconsciously on this topic.
-	- ![[_attachments/Nov-16th-Mon-20261116214732730000.avif|695]]
+	- ![[./_attachments/Nov-16th-Mon-20261116214732730000.avif|695]]
 - ###### 21:05
 	- ⭐Whole thing is just gold. Massive blind spot. 
 		- I'm out of my league here, but I feel lie there's really the Mother archetype encoded in this clip, and it's a positive archetype. Divine even. Because sometimes it makes me breakdown, and one could say that "yeah, yeah, you want to crawl back into the mother's belly and slowly dissolve into nothingness". But like in this case - I had a bit of tears, but didn't cry - it was like as if I came to mother to re-establish the center of known territory, and she then pushes me back into the unknown with motherly love. Like when mother doesn't want to protect the child by sheltering him from the dangers, but instead it teaches the child to withstand dangers by exposing him to moderate amount of those. 

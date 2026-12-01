@@ -55,6 +55,10 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 17:57
+	- another PIA bug in quartz. 
+	- One good thing about vibecoding with this obvious bugs - is that at least it gives me minimal chance to survive among those software engineers. Like they're lightyears more experienced, but they just don't want to think through things. Not all of them, obviously, and against those I'm fucked. But at least there's chance to land some punches in this fight. 
+	- But it's just so frustrating. Like my life depends on their promise that this shit works "batteries included" - but it doesn't. So they break trust, which is bad, because this is how things are reduced in their complexity, but also it's like constantly threatens my life. 
 - ###### 17:11
 	- Didn't ate when should've, and now there's an "emergency power outage" that can last from like 15 minutes to 6 hours... so yeah..
 	- But at this point I'm getting kinda scared of the first meal because of that absolutely devastating crash it brings.
