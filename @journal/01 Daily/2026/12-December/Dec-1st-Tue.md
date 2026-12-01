@@ -50,6 +50,17 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 17:29
+	- Ok, I can't work on this pace for now. 
+- ###### 17:01
+	- **Optimizing LLM subscription usage**
+		- There may be one optimization for optimizing usage of subscription. On hourly basis to have some automated script that runs a minimal query just to keep the usage. 
+		- Nah, because I need 5 hour window to be run 2-3 hours before I start the work. 
+		- Do I need it though? Or maybe I need 2 subscriptions? Well, with 2 subscriptions you'll hit those windows anyway. So it doesn't make things easier. 
+		- Well. It does if you make a temp patch to automatically switch between oauth keys. AND, beyond that - to use luna on separate account. 
+		- 40$ though...Because like yeah - right now I'm active. But when another depression episode comes in - that'll be wasting 20$. 
+		- Nah, look - you'll need that. You worked for a few hours - productively - and you're on 89% weekly. 11% done. So if you continue to work today in the same pace - weekly would be done in 3-4 days. With 2 subscriptions you can offload luna right away, which will increase main usage 2x (since I'm using explore tool so much, that it basically on par with terra model)
+		- So yeah, I'll have to lean into 2 20$ subscriptions. That seems like should cover me even on the most demanding tasks. 
 - ###### 16:04
 	- Chances that anyone at all will read that apology is slim to zero, but it must be locked down in there, permanently, if that's true apology. Which means it contains "how I won't do the same mistake again", and not "I say sorry to feel better, but probably I'll complain again".
 - ###### 15:51
