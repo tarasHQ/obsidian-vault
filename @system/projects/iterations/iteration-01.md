@@ -368,5 +368,5 @@ UPD. User input in plan doesn't make sense after flows are done. Reflection and 
 	- I need that list with descriptions. It proved to be useful for reducing cognitive load of parsing previous tasks. BUT. Here's the thing. It can be written manually. Steps too. Since they're supported by LLM and only curated by you. It's a bit PIA, cuz LLM would need to read plan to insert this block. BUT. It's preserves its usefulness + llm get to have overview too AND on website it's in original form as well, which means if there'll be lots of those - I wouldn't have to wait until everything gets parsed built by quartz. It will add time for sure. 
 	- So, let's lock this in. you have:
 		- table of steps with relative links + state/status. 
-		- list of steps with descriptions. But how would I dim them? Comments. Makes lots of sense. ![[_attachments/Snipaste_2026-10-27_12-15-27 (2).webp|395]]
+		- list of steps with descriptions. But how would I dim them? Comments. Makes lots of sense. ![[_attachments/Snipaste_2026-10-27_12-15-27.webp|395]]
 		- But that means you have to play with styles a bit, because all those styles within comments need override. But that's not a big issue. Not big at all.

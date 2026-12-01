@@ -50,6 +50,22 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 06:49
+	- **Maybe I need sleep after the first meal?**
+		- I'm thinking about biphasic sleep. 5-6 hours at night. Then 2-3 hours after the first meal.
+		- Maybe that post-meal crash hints on this? Because like I can do on 5-6 hours of sleep. There's more than enough proof for that. But it's questionable on like doing 5-6 hours for a month. 
+		- So. I sleep 5-6 hours, then work for 5-6 hours. then eat. then read + sleep. 2-3 hours of work + meal + 2-3 hours of work. Maybe worth it? 
+- ###### 06:13
+	- Minmaxing LLM's subscription usage like mad) At times like this I truly grateful for my project, because one of its goals was to make usage of LLMs as cheap as possible, and even in its current deep alpha state - it still provides a big benefit for me over claude, codex, etc. 
+- ###### 06:01
+	- Maybe music is related to people/isolation? Like I was saying previously that when there's no people around - sensitivity to people increased, and maybe only listening to people...
+	- nah, that's bs - I don't have the same from watching bible lectures. It's interesting, but I'm not like proceed to work without friction. While with music I did in this case. 
+- ###### 05:49 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Weird. I'm still in pain, sleepy, tired - but for some reason I can work productively. And like be engaged in what I'm doing. 
+	- Music definitely plays a huge role. But also I know that it exhausts itself pretty quickly. So I won't be able to push a lot. But still.
+- ###### 04:34
+	- Should I go throw out the trash? Perfect time. I'm a bit scared though that they may sit and wait for people going out under the cover of darkness) But well, I need to. Simple as that. 
+	- It's just... weird facial headache, wisdom tooth is acting up. And just usual headache. Probably anger issues added to that. Mood is fucked by these unnecessary issues I had to check and fix. It's cold as hell in here - but out there it's even colder. So I don't really want to go out there. But that's fine. You want to improve masculinity - that's how you do it. You act on it anyway, because you have to.
 - ###### 04:03
 	- What can I do to not be angry? 
 - ###### 03:50
