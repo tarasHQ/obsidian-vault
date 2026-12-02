@@ -30,6 +30,7 @@
 - 📄`Obsidian` - Sync settings, editor settings, maybe per-device plugin settings? It doesn't sync ALL. So check it out.
 - `git` - .gitconfig to use noreplay mail
 - `Microsoft Office` - https://config.office.com/deploymentsettings (download installer and place xml with `setup.exe /configuration test.xml`) so you can install only word/excel.
+- 📄`Nvidia App` - Exclude some apps from gsync (Viber, premiere) to prevent flicker
 
 ## Installation Process
 - Figure out how to use proper user name and not its BS with cropped email.
