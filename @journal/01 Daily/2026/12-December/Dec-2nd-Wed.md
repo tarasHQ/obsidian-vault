@@ -64,6 +64,17 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 20:46 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Getting pretty hungry. That's 6 hours into the day. 
+- ###### 19:19 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- **Don't forget the Action**
+		- It feels like as long as I started to orient towards more action - I can sustain the meaningfulness for longer stretches. 
+		- And it's kinda painless. Because Instead of planning everything at once - I try to plan reasonable boundaries where modular implementation can be done. And then I have isolated planning for that scope which leads to much-much smaller planning-to-action time. 
+		- Flows though... not aligned with it. I'm using new tool to have nested tasks with parent working as the plan with steps basically. It's much faster. Drawback - I can't edit some things. So I must be more precise in my input. But that's worth the price.
+		- Primary/Secondary tasks - also still super useful for action-orientation.
+			- Huge. Because allows to multitask and not look at walls much. 
+			- Secondary task is usually in easy-to-medium complexity. 
+			- And another big addition. To preserve decisions/reasoning/etc. - those are done within the current phase main task. I just create a step at like 80+ (99 being the default end step), so I have like 20 steps for secondary things while I'm doing a main one much more complex. 
 - ###### 17:23 | MEANING:🟢 | PRIDE:🙏
 	- ==🟡Praise God! I don't want to PMO. I don't care about "hard work of yesterday". I'm engaged. I'm with meaning. The work flows.==
 		- So I didn't know that the Devouring Mother complex not only falsified present, but past as well. Like right now I would be glad to have a day like yesterday. While an hour ago it felt like a burden. 
