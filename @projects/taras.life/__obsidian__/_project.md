@@ -205,7 +205,6 @@ GROUP BY true
     - Minor fixes
       - When the mobile menu is open, scrolling with touch or a mouse also scrolls the page behind it.
       - Size of menu button to iOS safari buttons size
-      - bug when I’m scrolled down on the page, then pick another explorer page it scrolls up, which is bad and wrong
       - indentation of lists should be 1/3 of now for phones(in obsidian too)
       - During scroll menu button isn’t clickable but should be
         - iOS Safari consumes the first tap during page momentum scrolling. A standalone test on iPhone worked: make the content an independently scrollable area (`overflow-y: auto`) and place the floating button outside it, so tapping the button during scrolling registers immediately.

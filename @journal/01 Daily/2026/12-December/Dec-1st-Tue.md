@@ -50,9 +50,11 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 03:58
+	- Search got much-much more complicated really-really fast. Lots of diagnostics done, and I'm barely into the planning phase. 
 - ###### 01:45
 	- **On Music**
-		- Ok, for sure there's benefit to not listen it on background and use strategically. Like FOR SURE. I
+		- Ok, for sure there's benefit to not listen it on background and use strategically. Like FOR SURE. 
 - ###### 01:01
 	- Thyroid gland kinda disturbs me. That's the worst of this involuntary isolation is that I can't risk going back and forth between doctors to check it out. And also anxious mind instantly kicks in "what if it's cancer?" and then it leads to thinking whether I should continue this project if I'll die soon. That's tendency to negative thinking) Worst thing is that it's not like a joke, I kinda think about that as if it's serious. 
 	- Hopefully it'll pass. Can't do much besides that) 
