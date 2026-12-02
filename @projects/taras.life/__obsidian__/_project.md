@@ -30,6 +30,7 @@ GROUP BY true
         - it's just unclear. If I will build locally and worker will only run it - then it's easier, I guess? I don't know.
     - ###### SEO - Worth to research %% fold %%
       - Just placeholder. I need to have at least basics set up. Do proper research. And make sure it's all good.
+      - https://chatgpt.com/share/6b106fcc-33e4-83ed-80a8-386730dbba0f
 - ### Doing Now
   - #### IDEAS
     - Why? %% fold %%

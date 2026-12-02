@@ -75,6 +75,10 @@ GROUP BY true
 **READY**
 Finalize the phase — meta-reflection on what worked, long-term knowledge extracted so plan info can safely die-off, frontmatter set, phase archived.
 
+### ◉ 84 - EXTRA - Site-Owned Theme Toggle
+**IMPLEMENTED**
+%%Replaced the Quartz darkmode toggle with a site-owned toggle using shared sun and moon icons, an animated transition, and mobile-specific placement. Preserved saved-theme behavior and synchronized browser theme-color with the header's CSS color. Chrome PWA updates live; iOS Safari's notch area updates after reload but not live when toggling.%%
+
 ### ◉ 83 - EXTRA - Mobile Header And Dark Presentation
 **IMPLEMENTED**
 %%Added a 100vh body minimum for the observed iOS Safari appearance, a theme-colored mobile header with a pure-black dark mode, and a 5px header-edge fade that remains visible when the header hides. Darkened the warm dark-mode page gradient.%%

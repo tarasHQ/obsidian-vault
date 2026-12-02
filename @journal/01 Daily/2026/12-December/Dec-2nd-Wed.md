@@ -64,6 +64,13 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 22:19
+	- 7 hours. And I'm kinda done. 
+- ###### 21:23
+	- Just pushing a bit more, don't know how I'll feel after the meal... but well... here's how my assumption that feeling is the inferior function for me. Differentiate "how I feel" from "what I need to do to keep walking on upward path".
+- ###### 20:57 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Don't really want to watch Peterson's Exodus during the meal... idea was good, but they're all over the place in discussion. Really hard to follow because like Peterson tries to purse something valuable, and some of them just like making speeches instead of following the thread. Distracting... 
+		- maybe first days is like that but it'll get better? Probably. Maybe speeches will get boring, or they will be comfortable enough to not like try to insert speeches just to not be useless... 
 - ###### 20:46 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Getting pretty hungry. That's 6 hours into the day. 
 - ###### 19:19 | MEANING:🟡 | PRIDE:🤷‍♂️
