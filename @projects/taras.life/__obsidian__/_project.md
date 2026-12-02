@@ -17,7 +17,7 @@ GROUP BY true
 
 - ### Polishing
   - #### IDEAS
-    - ###### Scroll Restoration %% fold %%
+    - ###### Preempt the page paint %% fold %%
       - **Refs**: `C:/Users/Taras/Dev/_other/TurnTrout.com-main/__obsidian__/artifacts/the-pond-design.md` (§"Solution: Preempt the page paint", quotes; links historical `quartz/static/scripts/instantScrollRestoration.js`, absent from snapshot) · `C:/Users/Taras/Dev/_other/TurnTrout.com-main/quartz/components/scripts/spa.inline.ts` (current SPA router — no save/restore)
       - **Problem**: back/refresh restores scroll before images reserve space → restored offset drifts as layout grows; browser-native `scrollRestoration` is unreliable+racy on static sites.
       - **Solution shape**: inline pre-paint script (NOT external, NOT `beforeDOMLoaded` — must run before first frame); sets `history.scrollRestoration = "manual"` to stop native restoration fighting; reads stored position from multiple stores (`history.state` / `sessionStorage` / `localStorage` — different nav paths populate different ones).
@@ -84,13 +84,13 @@ GROUP BY true
       - Like OG or favicon?
       - I'm not sure about ALL images, but I can do 8bits of hash suffix to their name. They're unlikely to change too, especially with the same name. It's just if I overuse it - it may be hundreds of megabytes of cached data. On another hand, I don't really overuse images, and on top of webp compression - 100 images would take like 10 megabytes of cache, which is negligible.
     - #### Images
-      - ##### Favicon/OpenGraph/Logo %% fold %%
+      - ##### Favicon/OpenGraph/Logo
         - ###### OpenGraph %% fold %%
           - No idea whatsoever.
         - ###### Logo %% fold %%
           - Also not sure. Do website first, and then fit logo under styling
           - You can use that Dore's painting + LLM to have some variations?
-      - ##### Async loading %% fold %%
+      - ##### Async loading
         - ###### Loading %% fold %%
           - Notes
             - Issue isn't as much about the size (until it's extreme, which it won't be), but about the response delays. Like current page with only 4 images for inspiration would probably be 200-300kb optimized. Which takes some time for cloudflare. I don't know how it works, but in my tests there's is significant difference.
@@ -120,7 +120,6 @@ GROUP BY true
       - Coordinate matching, highlighting, and revealing: open only the necessary folded ancestors before scrolling, and decide what happens for title-only, tag-only, and other results without a suitable body match. Keep preview and destination matching consistent where practical.
       - Handle Search previews and link popovers as independent copies: start from author defaults, scope controls and revealing to the copy, and avoid conflicting IDs. Preserve page, section, and block transclusions; their processing order matters. Copied-content integration is unfinished, not a completed Folding capability.
       - Check the actual checkout and current migration direction first: archived Phase 005 records report Folding implemented, but its feature files were absent when the phase was closed. See `phases/_archived/005/_plan_005.md` and its initial reflection for historical decisions and details.
-
     - ###### Mermaid Diagrams %% fold %%
       - I plan on using them. Later.
       - `pele` package was recommended on one website (with ref link though).
@@ -130,31 +129,14 @@ GROUP BY true
       - OR you can consider SVG approach on build time. And cover under image viewer feature.
     - ###### Image Viewer %% fold %%
       - Scroll to zoom in/out into mouse position on the image.
-    - ###### Remove CLI entirely %% fold %%
-      - `bootstrap-cli.mjs` + `quartz/cli/*` → thin `scripts/build.mjs` (esbuild transpile + run `build.ts`)
-      - Kills: `create`/`upgrade`/`restore`/`sync`/`plugin *` commands, `cli/templates/*.yaml`, `plugin-git-handlers.js`, `plugin-data.js`
-      - Kills deps: `yargs`, `@clack/prompts`, `serve-handler`, `ws`, `ansi-truncate`, maybe `isomorphic-git`/`@napi-rs/simple-git` (check git-date source first)
-      - OPEN: keep `--serve` (port ~100 lines to `scripts/serve.mjs`) or drop preview entirely?
-    - ###### Remove 30 unused i18n locales %% fold %%
-      - Keep `en-US` + `definition.ts` only; external plugins don't import `quartz/i18n` (verified)
-    - ###### Remove verified-dead code files %% fold %%
-      - `quartz/util/emoji.ts` (og-image bundles its own emoji util)
-      - `quartz/components/frames/FullWidthFrame.tsx` (only `minimal` + `default` used)
-    - ###### Remove `emojimap.json` (15 MB) %% fold %%
-      - ⚠️ `og-image` bundled code reads it by filesystem path — move file, build, verify OG images before deleting
-    - ###### Remove unused/redundant styles %% fold %%
-      - After SCSS→CSS migration: audit base/callouts/popover for styles of removed plugins (e.g. things tied to dropped features)
-
 - ### Pages
   - ###### Refined entry pages %% fold %%
     - Replace temporary folder-tree listings with more specific, visually refined navigation as each section develops; consider how entry pages and existing READMEs should relate.
-  - ###### Scroll-aware mobile header %% fold %%
+  - ###### Scroll-aware mobile header
     - Revisit showing or hiding the mobile top bar based on scrolling; the current sticky bar is deliberately simpler.
   - ###### JavaScript-required warning %% fold %%
     - Show a warning when JavaScript is unavailable, explaining that the website requires JavaScript to work. This is a separate future feature, not an Explorer-specific no-JavaScript fallback.
-  - ##### Buttons %% fold %%
-    - ###### Up/Down Floating Block %% fold %%
-      - On bottom right. Scrolls up/down. Especially useful if you'll have that planned navigation on top of the page.
+  - ##### Buttons
     - ###### Download .md or .pdf + copy .md + get link to page %% fold %%
       - Why not? Compact. If I want to debug something - easy. Download a page to put into LLM - good too. So yeah. Wouldn't hurt for sure.
       - Location. Either top near title, or bottom. Check examples, see what fits it more.
@@ -199,7 +181,6 @@ GROUP BY true
 
 - ### 02 Basic Functionality
   - **Ideas**
-    - scroll restoration
     - ###### Relative Links
       - dataview queries are broken. Maybe something else too. Need to redo dataview queries to dataview js probably. with some id. and style either in dataviewjs or, more likely, through quartz's css.
     - Minor fixes

@@ -64,6 +64,15 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 17:23 | MEANING:🟢 | PRIDE:🙏
+	- ==🟡Praise God! I don't want to PMO. I don't care about "hard work of yesterday". I'm engaged. I'm with meaning. The work flows.==
+		- So I didn't know that the Devouring Mother complex not only falsified present, but past as well. Like right now I would be glad to have a day like yesterday. While an hour ago it felt like a burden. 
+- ###### 17:06
+	- I'm seeing that I was asshole in relation to the Quartz. But man it feels good that it didn't have any updates for the last two days)) 
+		- Well, I'm again being an asshole, just under cover of a "joke". It still implies what I meant. So yeah..
+- ###### 16:52 | MEANING:🟡 | PRIDE:🙏
+	- So yeah, broke down even a bit during praying. Like I do sometimes from Anoana clip. That was new one. But feels like this signifies genuine prayer (I hope). I wanted to have a usual meal instead. But during prayer I already knew the answer, I just have to look honestly enough to see it. I need to work right away. Maybe less, but for sure going to the meal right now would be a lesser evil. But it's hard man, I still crave for those temptations. Not nearly as much - but it's in there. And today I was really lucky to caught myself, because for sure I was possessed by the mother complex. But... here's another application of the Sodom and Gomorrah story. God can spare the totality if there's a very small amount of goodness in it. That 1% of awareness that caught me, while 99% of me wanted to just drift into indulgence binge - was exactly this situation. 
+	- I'm still in the Desert though. And work will still suck. But I can try to make my best out of it if I look low enough. Progress, curiosity, meaning - it's all right there, in front of me, I just can't see it, as if those were "objects" that visible only in like low frequency (of EM waves, I mean non-light). Ok, I'm starting to yap. At least 2 hours of work should be in front of me.
 - ###### 16:06 | MEANING:🔴 | PRIDE:🤷‍♂️
 	- It's insane, as soon as that idea got my attention - now it occupies the whole vision. 
 		- That idea says that yesterday I worked too hard. And now I'm discouraged because of it. I shouldn't push myself like that. And have to...
