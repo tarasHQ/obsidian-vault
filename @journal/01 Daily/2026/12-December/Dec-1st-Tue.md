@@ -50,8 +50,38 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 01:45
+	- **On Music**
+		- Ok, for sure there's benefit to not listen it on background and use strategically. Like FOR SURE. I
+- ###### 01:01
+	- Thyroid gland kinda disturbs me. That's the worst of this involuntary isolation is that I can't risk going back and forth between doctors to check it out. And also anxious mind instantly kicks in "what if it's cancer?" and then it leads to thinking whether I should continue this project if I'll die soon. That's tendency to negative thinking) Worst thing is that it's not like a joke, I kinda think about that as if it's serious. 
+	- Hopefully it'll pass. Can't do much besides that) 
+- ###### 00:43
+	- Laid down for 10-15 minutes. Well, let's see if this idea was true.
+- ###### 00:00 | MEANING:🔴 | PRIDE:🤷‍♂️
+	- Pretty strong urge to PMO. 
+	- Which means I'm doing something I shouldn't be doing. Or I'm not doing something I should be doing) 
+	- **Reflection on why I don't want to work?**
+		- So, do I now what to do? - Yes. Main task is `pagefind` search integration instead of quartz's plugin + secondary task of floating control buttons. So I can multitask and not just stare at wall when LLM researches. 
+		- Do I need search? - Yeah. Because quartz's is unreliable and heavy. Thank God I'm not angry because... because why? Because I see it as reality. This doesn't mean quartz is bad. Or search is poorly written. I have requirements, the search doesn't meet them - simple as that. 
+		- Floating control buttons too. But I kinda get paralyzed by this styling issues. I don't know how to place them. What style choose for them... Lost a bit. 
+		- And unsurprisingly am sleepy and indulgence-seeking.
+		- **What if this is mechanical?**
+			- I'm way out of my even approximate knowledge with this Jungian functions. BUT. I thought that inferior Feeling function is kinda like if you feel more - you'll find more libido there. Stupid, yeah. But maybe partially right. But I was thinking on von Franz's wording for these function, she said it's the most undifferentiated one. 
+			- Which lead me to think - what if it's undifferentiated, exactly because right now I don't feel like it, and was considering PMO/sleep as result of it. What if "differentiation" is the ability to say - I don't feel like it, but mechanically now I have setup the process of work that is good, and I will do it even though I don't feel like doing it? 
+		- **Mechanical specifics**
+			- Make a tea. Because it's so damn cold. So the cold won't distract during attempts to get engaged.
+			- Music. Yesterday I had some success with it. I don't know if it can be used daily, but if I don't use it just for background - seems like it helps and kinda wakes me up. 
+			- The process - as described above. 2 task. Primary and secondary. Everything is setup. 
+				- And also those flows. I can combine both tasks in single phase. Think them through in parallel. And have whole thing self contained. 
+			- 1-2 hours till the meal, so I'll run timer for 2 hours, to not have this as a work session without the end. Limit puts limit on executive complexity, which should help. 
+			- And just work unmotivated while you're "not feeling like working" ? 
+		- **The feeling**
+			- And maybe I kinda get these glimpses of "differentiation", because I'm like thinking *"wait, I can actually do it? Like I can actually just ignore "not feeling like it" feeling and do the job anyways?"*
+				- Those are like 1 second flashes of meaning. 
 - ###### 23:36
 	- Researching more about search packages I can integrate. Not sure for now. 
+	- Definitely sucks out the meaning and joy for some reason. Not much movement. 
 - ###### 22:59 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Movement reduced. Checking multiple things in parallel, getting paralyzed a bit. Search plugin is not really there, honestly. So I'm thinking about whether it's worth to bite the bullet and add new search - which can be pretty big PIA to do. 
 		- But you know, the issue is that I search "the anima", for example to get all anima references from the page, and instead it shows me a page with highlighted "the", and also there's too little results. Obsidian finds like 20 files with exactly the Anima mentioning. While Quartz' search finds only a few pages. The rest is animation/animal/etc. So that won't work either. 
