@@ -50,6 +50,16 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 05:08
+	- Started making bread. 1:20 till the end. So I'll guess a bit of work will happen. Or not. 
+	- **Reflection on recent productivity**
+		- Planning is hard. Like very hard. When I was doing migration - it was moving relatively fast. Gave a lot of meaning. Now I went to a major issue that is pretty complex. Progress slowed down by a lot. Not much meaning either. Not sure how to approach it. 
+		- Like if I push now. It may backfire. That's what makes me cautious about work. So I don't really know.
+		- Another issue is indulgence, because moments like this implicitly say that "yeah, you deserved it, relax" - but in practice I already know, that at the very least I sabotage my next few days when the urges will skyrocket again. 
+		- So the issue is that I don't know what to do. Can't sleep. Can't turn off bread maker and put it on smart plug with timer. Otherwise it'll beep like mad and wake me up.
+		- What should I do? 
+- ###### 03:59
+	- I'm done probably. Tired, sleepy. Will eat then sleep. Likely)
 - ###### 03:58
 	- Search got much-much more complicated really-really fast. Lots of diagnostics done, and I'm barely into the planning phase. 
 - ###### 01:45
