@@ -50,6 +50,12 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 02:47
+	- I just feel awful. Headache. Fogginess. Neck. 
+	- Watching those videos didn't help. I'm just done. Should've stopped at 5-6 hours. Instead of pushing to 7. 
+	- So, fuck it? Like maybe PMO will reduce this tension? Through physiological side? It's this weird limbo state where I'm not sleepy, but want to sleep, but won't fall asleep. And can't work either. Not even interested in youtube. 
+	- Fuck it or keep fighting? 
+	- Probably fuck it. I'll see if it helps with this. Because like it's just shittiest state. 
 - ###### 01:46 | MEANING:🔴 | PRIDE:🤷‍♂️
 	- **Awful "Rest"**
 		- So. Awful relaxation. Got the headache out of it. 
