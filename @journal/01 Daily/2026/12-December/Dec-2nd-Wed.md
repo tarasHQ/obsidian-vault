@@ -47,23 +47,30 @@ OVERVIEW_FOR_VIDEO
 
 ---
 
->[!tldr] CONTEX
->Sleep Duration - **0:00**
-> 
->Time Spent in Bed - **TODO**
-> 
->Approx. Compensation of Dreams - **TODO**
-
----
-
-## CREATED ARTIFACTS
-- 
-
----
-
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 01:46 | MEANING:🔴 | PRIDE:🤷‍♂️
+	- **Awful "Rest"**
+		- So. Awful relaxation. Got the headache out of it. 
+		- On the verge of PMO as well. It's just bad.
+		- Watched some youtube on phone too. Nothing highly dopaminergic. But still...
+		- The thing is - in the morning at least I'm kinda full of energy, usually without any kind of aches and more meaningful. 
+		- Now though - this load is crushing. And I'm afraid to pray, because it's like a last line of defense - if it doesn't work, then I have a last line of defense that is not defending. 
+		- Although I would say it's a bit different this time. Because it's not as wrapped in abstractions as it were in the morning. It's more like - everything sucks, just get at least some piece of pleasure.
+		- But what scares me is that it always starts with on. I have a screenshot that shows up during PC startup. It shows my schedule how in a week it goes from "I'll do it just once" to "3 days full of non-stop indulgence". 
+		- But it's so damn hard to resist it. Because I don't even know if I should resist it. 
+		- I just don't want to start that another cycle of this BS.
+		- I hate that I'm in this situation. Because like now what? No indulgence rule forever?
+	- **Logic of indulgence**
+		- Ok. On the face value. What's there? 
+		- Well, I got this very dodgy idea. 
+			- Anima is because animating. It makes the man alive and moving. That's why it's the Anima, and why it's feminine, because of how I'm loosing my mind resisting to look at some beautiful girls. 
+			- And also I documented few cases when I get this wave of enthusiasm when I jerk off. 
+			- Though I don't remember what exactly I was looking at during it. 
+			- But what if I need something to wake up that anima energy? And porn does it, but it's like waking it up, and then there's a massive crash, and the Anima goes back into the unconscious. 
+			- What if I need to just look at girls? To like spin up that hamster wheel when I can get into relationship or something? I doubt I need it sexual though. 
+			- I'll try it out, just for shits and giggles. Don't know what to expect, but will be aware. 
 - ###### 22:19
 	- 7 hours. And I'm kinda done. 
 - ###### 21:23
