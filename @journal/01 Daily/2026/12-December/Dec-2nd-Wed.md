@@ -8,37 +8,6 @@ journal-date: 2026-12-02
 ```
 
 ---
-
-```meta-bind-button
-label: Remove Night Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### NIGHT CHECKLIST
-	- [ ] Check audio delay to webcam
-	- [ ] Check TickTick schedule (correct day, scheduled)
-	- [ ] Set time of next sleep for stager timer.
-	- Obsidian
-		- [ ] Write overview of the current day
-		- [ ] Create journal for the next day
-		- [ ] Make sure all day's reflections are linked artifacts
-		- [ ] Delete Dream Analysis block if empty
-		- [ ] Delete other blocks if empty
-	- [ ] Night scene
-	- [ ] Check IP cam (quality, delay)
-		- [ ] Enable sleep blur
-	- [ ] monitor OFF (seems like keeping on makes him die faster)
-	- Cat
-		- [ ] Clean up cat's litter box
-		- [ ] Food + plate is in my room at the shelf 
-			%%(to feed right away and not be distracted by her)%%
-	- [ ] Make sure there's tomorrow's food out of the freezer.
-
----
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
 ## OVERVIEW
@@ -50,6 +19,20 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 06:42 | MEANING:🔴 | PRIDE:🤷‍♂️
+	- **Where shit went wrong?**
+		- Headache probably. Like I can barely have enough meaning to sustain me through the usual misery. Pretty significant headache just pushed me over the edge. And it still there. I wonder if it's blood pressure? Thank God no. 120/80. At least that issue seems to be solved by now.
+		- Besides headache - I needed proper rest where I completely relax my neck. 
+		- Maybe I need to go back to lower tv legs... that may be possibility as well. I think I have this headache because I keep my head up in relation to the neck.
+			- Ok, that's done. 
+	- **Indulgence Report**
+		- Should've go to sleep. 
+		- PMO mechanically was fun. But didn't help with the tension or spirit. 
+		- Youtube - the same. 
+		- ==🟡The issue of indulgence is that I fall in love with the fantasy==
+			- Like my awareness is increasing a bit. And I see that what I fantasize about indulgence is nowhere near as good in reality. Would say it's not good at all. 
+			- But yeah, when you raise the monster for 2/3 of your life - it doesn't disappear easily. Especially in such meaningless life... 
+	- It is what it is. Hopefully will have good sleep today.-
 - ###### 02:47
 	- I just feel awful. Headache. Fogginess. Neck. 
 	- Watching those videos didn't help. I'm just done. Should've stopped at 5-6 hours. Instead of pushing to 7. 
