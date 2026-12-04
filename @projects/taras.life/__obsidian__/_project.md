@@ -59,6 +59,16 @@ GROUP BY true
         - Cached with ttl 1-2 minutes.
         - Worker fetches. OR you do that through website, but not good though, unnecessary traffic. While worker will allow to centralize asset requests.
         - If there's no update at expected timestamp (+-5 seconds) - don't keep last image. Have placeholder instead. (if something explicit gets on camera and you shut down the recording? )
+- ### Other
+	- ##### Keyboard-only navigation
+		- scroll articles, use search as main navigation tool, stuff like that. 
+		- to use only keyboard, without mouse. 
+	- ##### Search
+		- ###### log queries for analytics
+			- with like 2 seconds debounce, curious if anyone would be using search and which queries are usually searched for.
+		- ###### "how to use search" button
+			- this kind of search may be used for navigation, you know, ctrl + k -> type path -> down arrow + enter
+			- explanation that paths/titles on fuzzysort while content on full-text search. So there's different rules. 
 - ### Remark42(obsolete) => Artalk(new one)
   - #### IDEAS
     - ###### Match website style
