@@ -50,6 +50,45 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 07:32
+	- And I'm starting to think that maybe these low states aren't as bad. Maybe that's a real view on my life, instead of enthusiastic one? 
+- ###### 07:11 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- I need a miracle. Like ok, I did had some planned indulgence and kinda was productive. But that will lead me nowhere at this pace. Simple as that. 
+	- And it feels like I need to sacrifice a lot to get that miracle. And I don't have enough meaning for that sacrifice. Because it's not a one-off thing. The sacrifice is my comfort, and where I'll be without comfort is into the desert of torture, every day, for months. 
+		- Well, that's a lie, if I'm being honest. You watched youtube/streams today. Are you comfortable? You also jerked off - are you comfortable? So yeah, it's not about the comfort. What you need to sacrifice is being a manchild. Work when you don't want to, and do a good job in that state. 
+		- Indulgence - that's another scary sacrifice. Why it's scary? You don't have a sword. Without indulgence you loose a shield too. It was an illusory shield, but I guess something is better than nothing. 
+	- But also the whole idea of this project is falling apart. There might be some admirable property of my situation if I managed to turn big L into a big W. But on practice I'm turning big L into a smaller L. Who is interested in that? 
+	- So yeah, the crossroads again. But how though? Like at some point I just get the knocked out, and whatever possess me then is nowhere near of whatever possesses me now. 
+	- I'm lost. 
+- ###### 06:04 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Issue is that the search got much more complex really fast. Again) 
+	- This is a major PIA. 
+- ###### 04:04 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- A hard problem with this search. Discourages me. Because there's no win-win situation. Everyone has a major drawback. And I don't have much time before the sleep... 
+- ###### 03:28
+	- Half-solution. Watch on background. And work. Porn delayed. Not sure about this, but it feels better than fully diving into the indulgence. 
+- ###### 03:11
+	- I'm at the "indulgence" point. Sad really. Because I will take it likely. And then sleep. 
+	- Other option would be to finish second part of the major task. But... but but but....
+- ###### 02:56 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Peterson raised interesting point about psychopaths. Well, it's not a new one, he said it many times. But for some reason it resonated with me only now. 
+		- That psychopaths betray themselves. What if that complex that literally tells me to shake fist at God and, practically, betray future me - is those psychopathic inclinations I had or have(?)
+		- I don't know what to do about it. But what if I'm more psychopathic than I would like to be (and I would like to be NOT psychopathic at all). Well, who knows. 
+- ###### 02:01
+	- Man... if I finish this website and whole taras-life project around it - and that won't bring me the meaning I seek. I'm screwed. Like right now I'm half-staying on the rails just because on the highest level that idea generates some fumes of meaning. It may be not enough to keep me on the track 24/7, but at least enough to keep me on the track generally. Without falling off for weeks/months. 
+		- If I make it public, and either it doesn't get traction, I get banned or met with strong opposition and distaste or else. Man... That's really a high risk and high reward game. 
+		- It may get me out of this misery or just push over the edge right back into the hell I came out from. 
+- ###### 01:53
+	- With music got some visions. My whole life feels like navigating a sea full of icebergs, on the massive and very "rigid-steering" ship, in the strong storm, at night with a compass for "GPS". Like every damn step is 50:50 chance that there'll be a mine, constantly fighting my way through, even in the indulgence can't be peaceful. 
+	- That's weird. Visual artifacts. Text moved upwards a lot. Scary. 
+- ###### 01:42
+	- ==Seeing admirable people - helps==
+		- Wardruna band in "Solringen" clip. It's light, not as hard as the others. But still feels very human and real. And... hm... mature? Can't explain it. 
+		- But like in this isolation I sometimes forget, that to have a dialog I don't need like "interactive conversation". Just by seeing interesting people my brain lights up and creates models of those people and interacts with them instead and it seems to count as somewhat "social" interaction. 
+		- There's so much happening in the background, but I'm kinda getting a bit more aware of it. 
+- ###### 01:33
+	- This time though it's not even a deal. Like I though that if theoretically I give in - is there a deal that maybe I could work more after that? And the answer is no - there's no deal. You give in and spend the rest of the day in there. Ate 4-5 hours ago. And also just finished a major part of the search for the website. Good place for a second meal. And then we'll see.
+	- I'm foggy though. So yeah, maybe indeed I'm wasted a bit. Messed up sleep schedule doesn't help either, to be honest) 
 - ###### 01:07 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- It's weird, because that bypass of blocks is just right there. So it will be like that with sweets as well. Or even worse. It's kinda scary, to be honest. 
 	- But because there's lots of tension - there's chance that something good comes out of it - but I can be damn sure that it'll be one hell of a torture. 
