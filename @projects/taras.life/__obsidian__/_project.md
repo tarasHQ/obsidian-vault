@@ -69,6 +69,8 @@ GROUP BY true
 		- ###### "how to use search" button
 			- this kind of search may be used for navigation, you know, ctrl + k -> type path -> down arrow + enter
 			- explanation that paths/titles on fuzzysort while content on full-text search. So there's different rules. 
+		- ###### Further grouping
+			- By top-level folder, for example
 - ### Remark42(obsolete) => Artalk(new one)
   - #### IDEAS
     - ###### Match website style

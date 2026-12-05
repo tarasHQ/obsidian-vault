@@ -41,10 +41,10 @@ GROUP BY true
 
 ## Persistent Storage
 %%Bullet list only for important high-level things that MUST persists between steps. AS CONCISE AS POSSIBLE. %%
-- Work in four broad stages: indexing; a Search window with separate Pages and Content groups; search and navigation within a selected page; optional previews or desktop side-panel exploration. These are direction, not a locked list of implementation steps.
+- Work in stages: indexing; a Search window with separate Pages and Content groups; in-page search and sub-results with their layout; and visual styling at the end. A layout toggle, previews, or a desktop side panel are ideas to discuss, not decisions.
 - Content discovery uses Pagefind over rendered HTML; page title/filename/path discovery uses separate metadata and matching. Content results initially identify candidate pages, not independently selectable passages. Pagefind word locations are not browser offsets.
 - The parent task orchestrates focused, self-contained `discuss` tasks. After the user returns with an implementation summary, update the plan and steps. Indexing was handled in the current task because its context was already available.
-- The indexing implementation is in place, but its Pagefind base-URL correction and watch behavior remain unverified; see Step 01 and the Search module README.
+- Indexing and the first site-owned Search window are implemented; focused review and verification of recent interaction changes remain open. Implement in-page search and sub-results next; defer overall visual styling until the functional work is in place. Root-hosted Pagefind URLs looked plausible, but destinations and watch behavior remain unverified; see Steps 01–03.
 
 ## Exploration
 %%Contains related exploratory knowledge to make initial exploration in the task more efficient.%%
@@ -54,7 +54,7 @@ GROUP BY true
 	- ##### Created Files
 		- `custom-features/search/` - site-owned indexing emitter and module README; read the README first.
 	- ##### Modified Files
-		- `quartz.ts`, `package.json`, `package-lock.json` - emitter registration and pinned Pagefind dependency.
+		- `quartz.ts`, `quartz.config.yaml`, `quartz/styles/custom.scss`, `package.json`, `package-lock.json`, `custom-features/sidebar/` - Search integration, dependencies, configuration, styling and overlay placement.
 	- ##### Context Files
 		- `__obsidian__/docs/AGENTS.md` - entry point to the project for LLMs.
 		- `__obsidian__/phases/007/_reflections/initial-reflection.md` - Search requirements and diagnostics; the newer four-stage direction supersedes selectable passages where they differ.
@@ -97,11 +97,27 @@ After trying scroll-following and faster toggle behavior, the interaction was ad
 **IMPLEMENTED**
 %%Separated the floating controls from the sidebar and added responsive menu, scroll-to-top, and two-stage article-end/page-bottom buttons.%%
 
+### ○ [05 - Search Visual Styling](./steps/05-search-visual-styling.md)
+After the functional Search and layout work, discuss and refine the overall visual presentation on desktop and mobile. The current styling is not approved; decide the appearance through iteration rather than prescribing it in advance.
+
+### ○ [04 - In-Page Search, Sub-Results and Layout](./steps/04-in-page-search-and-sub-results.md)
+Discuss and implement searching within a selected rendered page and presenting useful sub-results, including how users navigate matches, reveal folded content, scroll and highlight, with a safe fallback when a match cannot be identified. Define what sub-results represent and how they relate to page-level results; Pagefind positions are not browser offsets, and its processed text can differ from the live page.
+
+Work out the interaction and layout for these features on desktop and mobile. A toggle between two layouts is a possibility, not a decision; consider it alongside other options. Verify relevant existing Search behavior and result links as the integration requires; defer overall visual styling to Step 05. Scope and implementation details will be decided with the user in a focused discussion.
+
+### ◉ [03 - Site-Owned Search Window](./steps/03-search-window.md)
+**IMPLEMENTED**
+A site-owned window provides separate Pages and Content groups, on-demand loading and keyboard interaction. Visual styling, focused review and verification of later interaction changes remain open; Content results open pages without in-page seeking.
+
+### ◉ [02 - Page Discovery](./steps/02-page-discovery.md)
+**IMPLEMENTED**
+Fuzzysort matches page titles and paths using separate metadata; real-data ranking, current test coverage and result destinations need follow-up.
+
 ### ◉ [01 - Search Indexing](./steps/01-search-indexing.md)
 **IMPLEMENTED**
-Site-owned Pagefind content indexing and separate page metadata are in place. A normal build and one browser query succeeded; result URL configuration, watch updates, and other follow-up checks remain unverified.
+Site-owned Pagefind content indexing and separate page metadata are in place. A build and browser query succeeded; root-relative URLs were observed with the corrected base setting, but destinations, watch updates and other follow-up checks remain unverified.
 
-%% Future steps will be scoped through focused discussions rather than fixed in advance. %%
+%% Future implementation details will be scoped through focused discussions. Steps 04 and 05 are high-level plan entries; their step files have not yet been written. %%
 
 ### ◎ [00 - Start Of The Phase](./steps/00-start.md) 
 **READY**

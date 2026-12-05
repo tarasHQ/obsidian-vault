@@ -50,8 +50,17 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- ###### 23:26
-	- 
+- ###### 01:07 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- It's weird, because that bypass of blocks is just right there. So it will be like that with sweets as well. Or even worse. It's kinda scary, to be honest. 
+	- But because there's lots of tension - there's chance that something good comes out of it - but I can be damn sure that it'll be one hell of a torture. 
+	- Even now. I'm tired a bit. Discouraged a lot. Want to jerk off. And then youtube. 
+	- No idea how to get out. This one isn't a "cryable" complex. But oh well - I don't want to pray. That's biggest marker that something is wrong. Pridefulness maybe too. 
+	- ==That's actually a new information/marker that I don't want to pray==
+		- Because sometimes I do - and that usually when I'm at least open to reality/God. And now I don't, and I kinda don't care about reality/God. Like I consider porn/youtube without consequences. 
+		- Which is especially scary, because I thought that break down will kinda straighten me out for at least a few days. Not like for a few hours. But well... it is what it is. Miles better than the alternative, of youtube/porn/games/sweets for a week.
+- ###### 00:58 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- **Discouraged again**
+		- I really start to think that maybe the unconscious hints to me with these discouragements, that maybe, just maybe, I have to figure out a way to work discouraged? 
 - ###### 23:06 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- **On organization of tasks/issues**
 		- What discourages me right now is that I did a thing. And there's like 20 minor things things to do. And I don't have a way to kinda structure it nor approach it. 
