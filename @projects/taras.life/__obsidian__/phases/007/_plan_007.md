@@ -41,7 +41,7 @@ GROUP BY true
 
 ## Persistent Storage
 %%Bullet list only for important high-level things that MUST persists between steps. AS CONCISE AS POSSIBLE. %%
-- Work in stages: indexing; a Search window with separate Pages and Content groups; in-page search and sub-results with their layout; and visual styling at the end. A layout toggle, previews, or a desktop side panel are ideas to discuss, not decisions.
+- Work in stages: indexing; a Search window with separate Pages and Content groups; occurrence navigation and layout; and visual styling at the end. The agreed desktop sidebar Search and mobile journey are recorded in [Search experience decisions](./artifacts/search-experience-decisions.md); a preview pane is not planned.
 - Content discovery uses Pagefind over rendered HTML; page title/filename/path discovery uses separate metadata and matching. Content results initially identify candidate pages, not independently selectable passages. Pagefind word locations are not browser offsets.
 - The parent task orchestrates focused, self-contained `discuss` tasks. After the user returns with an implementation summary, update the plan and steps. Indexing was handled in the current task because its context was already available.
 - Indexing and the first site-owned Search window are implemented; focused review and verification of recent interaction changes remain open. Implement in-page search and sub-results next; defer overall visual styling until the functional work is in place. Root-hosted Pagefind URLs looked plausible, but destinations and watch behavior remain unverified; see Steps 01–03.
@@ -103,7 +103,7 @@ After the functional Search and layout work, discuss and refine the overall visu
 ### ○ [04 - In-Page Search, Sub-Results and Layout](./steps/04-in-page-search-and-sub-results.md)
 Discuss and implement searching within a selected rendered page and presenting useful sub-results, including how users navigate matches, reveal folded content, scroll and highlight, with a safe fallback when a match cannot be identified. Define what sub-results represent and how they relate to page-level results; Pagefind positions are not browser offsets, and its processed text can differ from the live page.
 
-Work out the interaction and layout for these features on desktop and mobile. A toggle between two layouts is a possibility, not a decision; consider it alongside other options. Verify relevant existing Search behavior and result links as the integration requires; defer overall visual styling to Step 05. Scope and implementation details will be decided with the user in a focused discussion.
+Follow the agreed desktop and mobile journey in [Search experience decisions](./artifacts/search-experience-decisions.md), including the sidebar layout and per-occurrence results. Investigate feasibility and verify relevant existing Search behavior and result links as integration requires; defer overall visual styling to Step 05. Detailed implementation remains to be designed.
 
 ### ◉ [03 - Site-Owned Search Window](./steps/03-search-window.md)
 **IMPLEMENTED**
