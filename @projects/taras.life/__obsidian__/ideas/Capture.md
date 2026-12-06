@@ -33,6 +33,7 @@
 	- ==REALLY GOOD==
 		- https://richardlemon.com/writing-decisions-for-my-future-ai-assistant/
 			- Especially top ribbon instead of menu..
+		- https://www.stephane-robert.info/en/docs/linux/fundamentals/discover-linux/wsl2/
 ## TIPS
 - **Look at the website through the eyes of first-time visitor**
 - **Make home page attractable (to be used in "digital gardens" collections)**

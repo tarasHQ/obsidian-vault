@@ -43,27 +43,32 @@ action:
 
 ## OVERVIEW
 %%Block to easily skim through journal entries and remember/identify which day it is based on key things that happened%%
-OVERVIEW_FOR_VIDEO
-
----
-
->[!tldr] CONTEX
->Sleep Duration - **0:00**
-> 
->Time Spent in Bed - **TODO**
-> 
->Approx. Compensation of Dreams - **TODO**
-
----
-
-## CREATED ARTIFACTS
-- 
+The new framework. Belief in the being as if it was good.
 
 ---
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 07:13
+	- And I forgot about that framework) But that's fine. Not the last time I will forget it. 
+	- On porn. Don't know. Feel good. Youtube after it - that's an issue. Wasn't much. But still. All in all - seems like better than nothing. Gives variety. People. Novelty. Key thing is basically work. If that can be sustainable like that - I will have nothing to say against it. Work is my ticket out from the hell. Especially highly efficient work. If I'll get better with that goal - I'm completely fine and happy with it. 
+	- Like at this point it's objectively better to spend a bit more on the indulgence than like 6 hours brewing in the tension. If that's a real choice though. I'll see. 
+	- I need to setup this framework automatisms the same way I got a habit to writing in this journal. It must be automatic. 
+- ###### 06:13 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Ok. Kinda PIA workaround for search. But seems to be working. I'll go sleep early. Don't want to push it. But I have exact vision of how it'll be done tomorrow. Turned out - between those 2 options I had, where both were loosing - there's third option that gets me win-win situation. All I had to do is to be open to it. But the wrong complex possessed me at the time. And that messed me up... 
+	- One thing I truly hope for - is that the more I practice this, the more I master it. But yeah, it opens the whole another layer of productivity boosts if I'll learn somehow to stay objective for longer. 
+- ###### 05:47
+	- Seems like PMO will happen today. All this additional complexity got me by surprise. But I don't make it compulsive. Job first. Higher goal. Then when I'll go to sleep - I'll consider whether I still want or not. 
+- ###### 04:38 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Seems like PMO urges are tightly related to the project. 
+	- But that's when indulgence must become subordinate to higher goal. Instead of acting impulsively on it - I recognize that it's too soon for the "another one". And especially when the urge arisen from the need to avoid the current work which brings me into the wilderness once again. 
+	- Like I wouldn't say it's the ideal situation. But feels like it has more embedded meaning than both poles of the issue. Knowing that I will be able to jerk off at some point yesterday or a day after - feels reassuring. Which means I'm not teared apart by the urges... yet... 
+- ###### 03:30 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- **On praying before a meal**
+		- So I tried it, and want to lock down an insight. 
+		- It's kinda like sacrifice. Because while I'm trying to construct a proper prayer - food getting colder. And I'm also hungry and want to dive in. And sacrifice is kinda like giving to God the first bite. For you - meal is colder and because it wasn't an impulsive act of consumption - it's less pleasureful. So indeed it's a sacrifice. 
+		- But I don't know if it's a good practice. Because these kind of things aren't objective. Although, on the face value, seems like worth it, just to remember to be grateful for things. 
 - ###### 02:11 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- **"Being that is good" (besides indulgence)**
 		- Indulgence is not enough. Idea that this belief will also help with the death complex and avoidance.
