@@ -45,11 +45,26 @@ action:
 %%Block to easily skim through journal entries and remember/identify which day it is based on key things that happened%%
 Trying to have a cake and eat it too. More indulgence. Complex and overwhelming tasks. But weirdly enough that indulgence kinda somehow makes me want to push more. Not through feelings, but through actions. Reduced post-meal discouragement too. (indulged before the meal)
 
+This is weird feeling. Like seems like that discouragement has some ties with the mother complex. So those cravings of infinite hunger for porn/food/games/youtube - have some correlation with discouragement. I wouldn't say that I didn't overindulged today. BUT. 2-3 hours in total? But little to no discouragement. Would've worked now too. but have to go to sleep. Wake up in 4-5 hours. 
+
+So yeah, maybe if I try to control those cravings, and subordinate them to the higher goal, and become master at doing so - maybe that's the way? 
+
 ---
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 05:12
+	- Ok. Done. Idea isn't to not have sweets because I have a mile of jumping through hula hoops before them. But to learn how to have a healthy meal, even though they're there, and easily accessible. Like yeah, I will fall to temptations, as I did to porn today. But I won't be able to learn self control if I'm staying away from it. As Peterson said - I must to build another machine to inhibit current one. And I believe the way is through control. Yes I indulge - but it's still subordinate to the higher goal.
+	- Hope I didn't make a mistake here. 
+- ###### 05:03
+	- Right now I'm pretty full. Adding sweets would put me over the edge. But if I don't include bread. And then have a bit of sweets... 
+	- Tough. Ideally I don't want any indulgence. But practically... 
+	- With sweets it's also more about the sweets + youtube than just sweets itself. 
+- ###### 04:53
+	- Should I order sweets or should I not. That what torments me. Today I a bit indulged too much. Porn from once in 3-7 days to twice a day is really not what I would want to have on consistent basis for the probably next month or two. BUT. It didn't really... well, I don't know. If I went through this day cold turkey - it might've been a great day full of maximum productivity OR a day where I just gave up and watched youtube and movies. So that's not clear for me. 
+	- And sweets, although it's a big temptation, but if I would be able to learn to control myself in the face of temptation - that's miles better than swinging between tyrannical control and mad indulgence. But also that's a bit scary as well, because what if it won't work? What if it'll be another indulgence binge? 
+	- I'm going to sleep. Will have to wake up soon. So probably a good way to fix sleep schedule. Work tomorrow
 - ###### 03:49 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- So, indulgence. More of it. But I'm curious if that is what removes the post-meal crashes? It's not proven yet. But maybe it gives just enough variety and novelty to no see my life as bleak? 
 	- Maybe if my project will get any traction and people will be in my life - there's a chance that I'll be able to drop indulgence completely. But right now? I would take what I had today over those clean days where I'm in a constate state of war with myself.
