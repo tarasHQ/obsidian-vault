@@ -43,13 +43,40 @@ action:
 
 ## OVERVIEW
 %%Block to easily skim through journal entries and remember/identify which day it is based on key things that happened%%
-OVERVIEW_FOR_VIDEO
+Trying to have a cake and eat it too. More indulgence. Complex and overwhelming tasks. But weirdly enough that indulgence kinda somehow makes me want to push more. Not through feelings, but through actions. Reduced post-meal discouragement too. (indulged before the meal)
 
 ---
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 02:27 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- So, I think 30 minutes of indulgence. Then a meal. And then I do, hopefully, last part of what's actually hard to do. After waking up - styling and probably search is done. 
+- ###### 01:33 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- These reflections are weird as hell. I was absolutely stuck. Again, situation where every option is a losing one. And somehow managed to find a third, win-win one. 
+	- Which says a lot about my perspective. It's complexes all over again. It's not that there wasn't that third option. But more like I didn't want to see it. I got overwhelmed because that's what dominating "negativity" complex does to me. You try what's in front of you - doesn't work? - give up. 
+	- So seems like walking maybe not only spins up brainstorming default mode network, but also kinda does something for those complexes that make them subside. 
+- ###### 22:42 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Don't want a pizza. Don't want PMO. Neither youtube nor games. Kinda eager even a bit to work. 
+- ###### 22:35 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- In Exodus series they raised this interesting point about forgetfulness of Israelites and Egyptians (including the pharaoh). Very resonating. They reached a conclusion that it's purposeful, that God doesn't find you, but you must seek it. Like sacrifice and work to find God. And also this constant moaning and bitching of Egyptians and Israelites, as if they didn't see all the "miracles". 
+	- Same with me. Like I can fall deep into the tyranny. Then ask God to deliver me from it. He does. And then I bitch and moan about thinking going back. When I was reading this story, I was kinda imagining myself as Moses, like one does with a good protagonist in a story. But now - not so much. There's much-much-much more of those initial stages of "Israelites in the Desert" in me, than there's of Moses. 
+- ###### 21:31 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Yeah, not nice. Got distracted. Ok. Overindulged now. What was wrong? porn then youtube. That's what was wrong. Youtube wasn't on the table.  
+- ###### 20:12
+	- And now also additional issue popped up. Kinda major as well... and without promised pizza something in me gets rebellious) 
+- ###### 19:40
+	- Well... that's anticlimactic. Can't order a pizza. There's hope that maybe it'll get fixed soon. But I doubt it... Shame. 
+- ###### 18:32 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Like today is Sunday and decided to have a pizza and maybe movie night. Shorter version. And here's the thing - this promise keeps me working. Like this stuff right now is overwhelming. Lots of things to track and do in parallel. New things. Unfamiliar to me. 
+- ###### 17:34
+	- Yeah, having urges frequently isn't a nice thing. But I would trade it at any time of a day for the opposite pole, where I have no urges but also the flow of libido is blocked. What I have now is more enjoyable. Not pleasant though. But engaging. I feel much more alive. Especially with anticipation that I actually can indulge as long as it's subordinated to higher goal. But yeah - rules are kinda blurred on edges, so I can see how a false positive might happen. But I just pray/hope that it's better for consistency. Instead of living through that pendulum swings. 
+- ###### 16:27 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- When complexity arrived once more - hard to say that being is good. Losing hope. 
+	- ==Being is good==
+		- All current complexity signifies that I'm working on real thing. Games are much more optimally challenging, but they are exhaustive. Like you know that when you got the rules - it's repetitive and boring. It's just how it is. 
+		- With this work - you have an advantage. Because complexity can always be pushed further. And "repetitive & boring" also becomes a complex task in itself. With games it's "what am I doing, I'm wasting my life on repetitive and boring gameplay". With work it's "I need to deal with repetitive and boring tasks to get out from this hell, so I should figure out how to make them interesting again".
+		- So. Again. **Being is good. Challenges, misery, suffering - are intrinsically good. You just have to learn to look low enough, to see God in them. **
 - ###### 15:25 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Have minor PMO urges. But now I think about it, maybe that's where the life force is? Like when I have urges - I'm not, how would I say... I'm not dead inside. Like if there's urges - then there's enthusiasm too. Opposite, when I'm under that death complex - I can indulgence not from the urge, but from the pain, to get away from it, but there's no urge. That's very subtle, but a very real distinction. 
 - ###### 14:24
