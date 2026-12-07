@@ -9,7 +9,7 @@ This artifact records the agreed direction for Phase 007's Search journey, occur
 - Group Content occurrences under their page. Show one result per matching occurrence, with a compact excerpt of surrounding text. Do not merge nearby occurrences into a combined passage, even if their excerpts look similar. Do not add proximity-based passage ranking; use page order for occurrences within a page.
 - Show the first five occurrences per page initially and a per-page hit count. The count is intended to count occurrences, not grouped passages. Clicking **Show all** expands that page's occurrence list to approximately twice its initial visible height, enough for roughly ten excerpts; the expanded list is scrollable and provides access to all identified occurrences, not just ten. **Show less** restores the initial view.
 - Do not impose a maximum excerpt length for now. Keep the whole match visible, add useful context, and avoid cutting words unnecessarily where practical. The amount of surrounding context and exact layout remain to be evaluated on real content. An ellipsis can indicate truncated context.
-- Pagefind's `excerptLength` and `excerptEllipsis: "…"` were discussed as options for Pagefind-generated excerpts. They do not automatically generate an excerpt for every occurrence; whether and how to use them for this design remains an implementation question, not a settled mechanism.
+- The fork's `occurrenceExcerpts` produces individual excerpts using `excerptLength` and `excerptEllipsis`. The current implementation requests 18 words of context including the match and uses `…` where context is truncated; the fork preserves a longer matched phrase in full.
 
 ## Queries and help
 
@@ -25,7 +25,7 @@ This artifact records the agreed direction for Phase 007's Search journey, occur
 
 - Keep the existing large-window layout and Pages/Content grouping as the starting point; detailed visual styling comes later.
 - Left-clicking a page result closes Search and opens the top of that page. Left-clicking a content occurrence closes Search, opens its page, and attempts to navigate to that occurrence.
-- Provide a visible layout button near the search input. Clicking it moves Search into the compact sidebar layout without opening a result. Animate the transition toward the sidebar; respect reduced-motion preferences with a non-moving alternative.
+- Provide a visible layout button near the search input. Clicking it moves Search into the compact sidebar layout without opening a result. Animate the transition toward the sidebar. The user subsequently clarified that the current developer rule applies: do not add reduced-motion handling.
 
 ### Sidebar Search
 
@@ -44,13 +44,13 @@ This artifact records the agreed direction for Phase 007's Search journey, occur
 
 Selecting a content occurrence should identify that particular occurrence, reveal any folded ancestors hiding it, scroll it comfortably into view, and briefly highlight it. A page result instead opens the page at the top without seeking to a content occurrence.
 
-If the occurrence cannot be identified confidently, open the page without jumping to an uncertain match and show a small message that it could not be located. Sidebar Search remains open when it was already open. The exact fallback position and message presentation remain to be designed.
+If the occurrence cannot be reasonably mapped, open the page at the top and show `Exact position on page is not found` at the top center for five seconds. Sidebar Search remains open when it was already open. The user accepts occurrence order as a practical tie-breaker for otherwise identical matches; it is best effort, not a guarantee, and no page/index version check is planned.
 
 ## Feasibility and follow-up
 
-- Pagefind locations are positions in its processed text, not direct positions in the live page. Verify occurrence identification, counting and navigation against real Quartz output, formatting across elements, repeated or identical text, folds, transclusions and SPA navigation. Do not silently jump to a different occurrence.
-- The diagnostic found that quoted phrase searches reported only the first occurrence per page. Investigate how to find all phrase occurrences, potentially with a separate scan, while staying consistent with Pagefind's normalization and word matching. A literal scan alone is not proven equivalent.
-- Verify how Pagefind reports non-exact locations and word variants before treating occurrence counts as exhaustive. “Show all” must not silently impose an arbitrary cutoff; what can be reliably identified still requires testing.
+- Pagefind locations are positions in its processed text, not direct positions in the live page. Verify occurrence identification, counting and navigation against real Quartz output, formatting across elements, repeated or identical text, folds, transclusions and SPA navigation. Identical-match ordering is an accepted best-effort guide, not proof of identity.
+- The custom Pagefind fork now reports distinct quoted-phrase ranges in `phraseMatches` and individual excerpts through `occurrenceExcerpts`. These are indexed positions, not browser offsets; mapping to the rendered page remains best effort.
+- Ordinary-query counts use Pagefind's reported `words` positions and quoted-query counts use `phraseMatches`. “Show all” must not silently impose an arbitrary cutoff. The fork can match nonliteral word forms; live-page navigation uses the returned marked text, not the typed query.
 - Check whether Pagefind's generated excerpts and settings can support any part of the one-occurrence-per-result display, or whether site-owned excerpt generation is needed.
 - Verify Search state across SPA navigation, result destinations, fold reveal, scrolling, temporary highlighting, and safe fallback. Test long expanded lists for responsiveness and the desktop/mobile layouts on real devices.
 - Keep detailed styling and additional keyboard shortcuts for later. This artifact does not create an implementation step or assert that existing Search has already been fully verified.

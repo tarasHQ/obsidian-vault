@@ -1,5 +1,7 @@
 # Search occurrence navigation: discussion and handoff
 
+> **Later implementation update:** This document records the earlier diagnostic, not current implementation status. The user subsequently accepted occurrence order as a best-effort tie-breaker for identical matches, declined an index/page version check, specified the five-second `Exact position on page is not found` fallback at page top, and chose the current developer rule against reduced-motion handling. An implementation pass now exists in `custom-features/search/`; its build and end-to-end behavior remain unverified. Earlier stricter duplicate wording and open questions below are historical.
+
 ## Purpose and status
 
 Self-contained handoff for Phase 007 and a fresh implementation/design task. It records the discussion, decisions, proposed navigation direction, evidence, and unresolved questions. It does **not** claim that occurrence navigation or the full occurrence-results UI has been implemented. The existing Search journey is documented in [search-experience-decisions.md](./search-experience-decisions.md); its older feasibility notes about Pagefind returning only the first quoted phrase are superseded by the documented custom-fork `phraseMatches` API.
