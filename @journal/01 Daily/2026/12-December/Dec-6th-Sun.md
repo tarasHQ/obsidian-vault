@@ -50,6 +50,13 @@ Trying to have a cake and eat it too. More indulgence. Complex and overwhelming 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 03:49 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- So, indulgence. More of it. But I'm curious if that is what removes the post-meal crashes? It's not proven yet. But maybe it gives just enough variety and novelty to no see my life as bleak? 
+	- Maybe if my project will get any traction and people will be in my life - there's a chance that I'll be able to drop indulgence completely. But right now? I would take what I had today over those clean days where I'm in a constate state of war with myself.
+	- But also I'm aware that there's an upward tendency of indulgence time per day. So yeah, should be careful here.
+- ###### 03:46 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Took more time than I wanted. But this time I went on comedy. And I might've found something. I'm VERY curious how it'll mix with that "death" complex. 
+	- Like that's the thing - nothing is useless. Dreams have reasons, crying has reasons, enantiodromia has reasons. And seems like laughing too. I don't laugh much. So maybe instead of indulging in some random BS - I should indulge in comedy? Shorts deliver it nicely. But man... short format videos is like playing with the fire. 
 - ###### 02:27 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- So, I think 30 minutes of indulgence. Then a meal. And then I do, hopefully, last part of what's actually hard to do. After waking up - styling and probably search is done. 
 - ###### 01:33 | MEANING:🟡 | PRIDE:🤷‍♂️
