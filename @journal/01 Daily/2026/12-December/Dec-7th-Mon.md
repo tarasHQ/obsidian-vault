@@ -90,6 +90,23 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 17:31 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- 543222
+- ###### 17:20 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Ok, but I'll do it differently. A pray. And awareness after each slice. Means I'll take those plastic gloves, to be able to type.
+	- Also...
+		- This is childish. Like how it's not? And I tried to justify it previously by using bad examples of manly men. But what about good examples? Those that just don't spend money if they shouldn't? Those that work even if they don't feel like it? Those that get the hell out from the hell, just on sheer faith in their decision? 
+		- That's a major blind spot. But I feel like the best I can do is at least to be honest. Like yeah, it is what it is - but I won't lie to myself. 
+- ###### 16:56 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Ok. Something weird happened. I don't want pizza. I want to watch Exodus lectures. With a healthy meal. Op. Op. Wait a second. No. Here it is. While I was writing that - I was basically trying to bring a point home, that I don't need a pizza as long as I'm fine on media, meaning I don't have anything interesting to watch.
+		- But then I thought about channels where there might be something to watch. And then I thought that there IS something to watch. And then instantly cravings for pizza came. 
+		- So I ordered one. Yes. I'm flying off the handle. I will pray. I hope I will pray. Before. See if that... well... that's weird, because God isn't a butler that grants wishes. And if I ask him to make me work after a pizza - that would be a wish.
+		- That youtube shorts. Watch a few more with Theo Von. And now get back to that writing - feels as if a child wrote it. But I have no issues with it a few moments after. Like I'm genuinely trying to figure out a prayer that is a prayer and not an "undercover wish". But that's interesting reaction. Those shorts that draw my attention - it seems like they play on maturity or real life or something. Hard to say though. But there is something. 
+	- But yeah... back to pizza.
+	- ==🔴If there's nothing to watch - I don't want a pizza or (likely) sweets== - simple as that. Is it though? Maybe because I watched those shorts. Because here's the thing - I crumble under pressure, but seems like that inferiority complex sometimes picks right aim and kinda sends the libido in proper alignment. 
+		- I'm inferior because I AM inferior but I can start with not indulging left and right, show some control and then you won't be as much inferior. 
+		- And this is triggered from seeing humans interacting. Complex interaction though. Between a guy that vaguely is "suitable enough" that I can put myself in his shoes. Like he's no 15yo boy or 70yo man. And then see a guy interact with a girl. Vaguely flirtatious. That's what's interesting to look at and kinda embody in the theater of my imagination. 
+		- But also videos with just boys together. That makes me remember about our "pack" in school. Though it's not as animating as girls. Though it's not sexual too. 
 - ###### 16:17 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Watching people laugh and interact on youtube - very interesting and meaningful. Especially men and women. But also reminds me how far I'm from that. But also it kinda creates some very weak fumes of necessity. It won't make me work. But I definitely think about it as a positive pull motivation.
 	- Also stumbled on a video of Rogan, where they said they have playlists to put them in right state of mind. Maybe I can use it too. I kinda wrote about it previously. But if I can't start - maybe use music here as well? But just like to not use it for background. It's hard to catch that moment, when it becomes background. And also when I disable it - feels weird and "too empty"... so there's that.
