@@ -90,6 +90,12 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 22:57 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- Youtube is at the issue here. It's the worst. Porn is like 15 minutes thing. Food - with lectures - kinda the same. But youtube. Like yeah, that content I was talking about is meaningful. But also at the same time it's too meaningful. It becomes x10 more meaningful than my life. And that's the issue... Tomorrow has to be a clean day. It has to be...
+- ###### 22:43
+	- That was crossroads, and that's why you meet the devil there. Youtube is just sucks me into it. I did some minor work, but that was bs mostly.
+	- But I know this path... compensation into absolute sobriety and then the desert and back to the indulgence.
+	- Though, now I start to think that maybe it's a mistake. OR maybe I just didn't have enough sleep, and routine was broken. Maybe tomorrow it'll be better?
 - ###### 17:31 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- 543222
 - ###### 17:20 | MEANING:🟡 | PRIDE:🤷‍♂️
