@@ -64,6 +64,16 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 14:24
+	- **On Games**
+		- Maybe it's detachment? Like the opposite is me being "hyper" attached, knowing that all hell will break loose if I give up. And with games it maybe works like unconscious compensation? Like that's the opposite that just makes me give up and don't care? 
+		- And so, hopefully, urges to work in real life that should come in a day or two - will be the result of subsided attached "pressure"? 
+- ###### 14:06
+	- Just trying to sleep later. So I guess games are helpful? I don't know... just don't sleep now. At leas 3-4 hours more...
+- ###### 06:42
+	- Ate. At least this was somewhat civil. Go back to the game. Weird thing - not thrilled anymore. But still kinda pulled into it. Not like with work. No discouragement. Even though, again, it's not as engaging as it was in the morning.
+- ###### 01:14 | MEANING:🟡 | PRIDE:🤷‍♂️
+	- And now it's not really meaningful. What if meaning is like a thing to get started? Nah. I just get bored easily. While I play it constantly varies between meaningful and not.
 - ###### 22:59 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- **On Games**
 		- So yeah, I'm downloading it again. I wanted to make it harder in the first playthrough. It was too easy.
