@@ -50,6 +50,8 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 02:25
+	- Can games feel so good because sense of responsibility/duty is suppressed? Like when I'm playing and I'm engaged - I don't care really about real life and my accomplishments. Maybe that's what makes games so powerful?
 - ###### 23:08
 	- Yeah, ok. I did just basic stuff. Without like thinking 10 years into the future. Make better now. Reasonably. And that's it. 
 	- Then went on some action missions. To progress in the story. And now building a bit more stuff in the base. This seems to did the job to get meaning back.
