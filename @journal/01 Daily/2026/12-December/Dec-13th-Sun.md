@@ -50,6 +50,8 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 16:57
+	- So... Same shit with games. Like replace the word games with work/tasks - and it'll be the same. Maybe a bit more engaging at first because of novelty. But now - I just don't see point in playing. The same I had at the start of the day. Like why even bother. 
 - ###### 02:25
 	- Can games feel so good because sense of responsibility/duty is suppressed? Like when I'm playing and I'm engaged - I don't care really about real life and my accomplishments. Maybe that's what makes games so powerful?
 - ###### 23:08
