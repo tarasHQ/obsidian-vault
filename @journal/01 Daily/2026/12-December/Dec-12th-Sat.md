@@ -12,10 +12,4 @@ journal-date: 2026-12-12
 
 ## OVERVIEW
 %%Block to easily skim through journal entries and remember/identify which day it is based on key things that happened%%
-==Missed a day with f-ed up schedule==
-
-
-## TIME LOG
-[[../../../_capturing/ideas|capture ideas]]
-`BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- 
+Missed a day with f-ed up schedule
