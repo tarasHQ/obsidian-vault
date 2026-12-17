@@ -50,12 +50,27 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 00:52
+	- Don't want to get into that work... 
+	- It seems like I can't handle unpredictability. Because like this project very well may need a thousand decisions and I know very little about everything I'm working with. So I'm paralyzed. Again. 
+	- Missing something here. 
+	- **Do I need this in a such kind of complexity?**
+		- Yes. Those videos won't be nearly as "watchable" and as low friction as they would through this workflow. 
+	- It's insane. Like I can play mindless games without any meaning. For hours. But I can't work like that? Yeah... from the tyranny of the indulgence - and into the desert. Now what?
+- ###### 00:38
+	- Interesting that during indulgence I wasn't interested in that music I usually listen to when I'm not in those indulgence binges. 
+- ###### 00:25
+	- Listening to the music brought an interesting insight of my behavior. I think I need universal solution to start working. But I thought that I just should use what is glimmering in the moment, without thinking whether it's good long term approach to this issue or not.  Because it's not, but it doesn't mean that it's invalid. Every time I have an obstacle - and use something to get on the other side - it's good. Because it serves higher aim. 
+	- Which kinda brings idea of the ends justifying the means. Which is a bit dangerous, because then I can be manipulated into idea that "porn" may bring... well, that's poor argument, because everything can be used as manipulation or deception to do the wrong things.
+- ###### 00:12
+	- Right now - I would love to play that game again. When things feel good and meaningful. So this is this crash out after a meal. But maybe it's not crash out, but an indicator to just relax for a bit? 
+	- And also that custom video editor idea is kinda complex too. Would be a bit hard to implement. So there's avoidance as well. 
 - ###### 22:40
 	- **On recordings**
 		- So LLM gives me a good idea to create my own app with minimalistic GUI to establish next iteration of recordings. But before that I want to walk-reflect on this. 
 		- Why I need recordings? 
 			- So this whole taras.life idea is authentic and genuine. Without them it doesn't make sense, because then I ask for blind trust. And it's not even about that only. It's also that I need to be kept in check, and without recordings I may drift off as well. So that's as important for the project as it is for me. 
-			- So this is very important. 
+			-  So this is very important. 
 		- Now, it's important, ok. Do I need it to be popular? I mean like do I need it to make watching experience convenient? 
 			- I think that yes. Because the idea of people watching me is what keeps me in check. And if I'll make videos as just low-effort dump then not much people will watch it, and effect of keeping me in check will be weaker. 
 			- So if videos have intrinsic value, and chances are that maybe they do - then I need to figure this out and have an aim to make them optimally popular through increased convenience of watching them. 
@@ -77,6 +92,8 @@ OVERVIEW_FOR_VIDEO
 			- Do I need those charts though. Because work on videos touching this as well. 
 			- Yeah, how I planned them in ideas. Makes sense. Then in journal entries I just have progress within a day. Single line though? Nah. Like I struggle to figure out how to have this in low-friction. 
 			- Well. array of number pairs. Split day in 3-5 blocks. (so maybe not even pairs) and then give value for each block. Like 50, 50, 0, -50, 100. And then a cumulative chart is build on those values on journal index page and maybe also on each journal entry too. Makes sense? I guess. 
+			- On the thumbnail - chart of the day. Also can be parsed automatically I think. 
+			- Question though is how to use it. Nah. That's too much. Focus on the video. And leave space to expand that project to support these charts. And then work on charts. 
 - ###### 21:36
 	- **Wait. Lock down why you're here**
 		- Awareness. Like yeah I indulged in everything I could, but I also tried to be as aware of it as possible. And because of that, I noticed suffering hidden behind all of that compulsive behavior. 
