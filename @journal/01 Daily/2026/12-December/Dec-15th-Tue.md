@@ -8,37 +8,6 @@ journal-date: 2026-12-15
 ```
 
 ---
-
-```meta-bind-button
-label: Remove Night Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### NIGHT CHECKLIST
-	- [ ] Check audio delay to webcam
-	- [ ] Check TickTick schedule (correct day, scheduled)
-	- [ ] Set time of next sleep for stager timer.
-	- Obsidian
-		- [ ] Write overview of the current day
-		- [ ] Create journal for the next day
-		- [ ] Make sure all day's reflections are linked artifacts
-		- [ ] Delete Dream Analysis block if empty
-		- [ ] Delete other blocks if empty
-	- [ ] Night scene
-	- [ ] Check IP cam (quality, delay)
-		- [ ] Enable sleep blur
-	- [ ] monitor OFF (seems like keeping on makes him die faster)
-	- Cat
-		- [ ] Clean up cat's litter box
-		- [ ] Food + plate is in my room at the shelf 
-			%%(to feed right away and not be distracted by her)%%
-	- [ ] Make sure there's tomorrow's food out of the freezer.
-
----
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
 ## OVERVIEW
@@ -50,6 +19,18 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 03:12
+	- Got bored again. Watched some guide video on the game - kinda want to play again. Weird..
+- ###### 00:12
+	- Ordered a pizza too. Watched Django Unchained. Then some youtube too. No porn yet.
+	- Previous idea was that basically ==I need to figure out how to reconcile that "high adenosine" state with "high dopamine" state==. Right now I'm in the latter, and although those writings feel good - I'm not doing them, because of highly dopaminergic behavior. Like food, movies, games. 
+		- Game though. Watched some youtube videos on it. Thought it'll kill my curiosity. But now I kinda want to get back in the game, and get better. Explore more. And also I'm aware that this is a pattern too.
+		- Previously I had the same thing over and over again. Something in that act of watching other videos in the game makes me want to go back... 
+- ###### 20:55
+	- **Adenosine**
+		- Slept too much. Then also reached for shorts. Here's the thing - I watched Alok's video (healthygamergg) on adenosine being positively correlated with tiredness and also antagonistic to dopaminergic circuits. Or something alongside these lines. 
+		- I wrote a lot of honest things below, but I slept for too long and then watched shorts. And now I also still have sweets (didn't throw it into the trash). And not really want to do what I wrote before going to sleep. 
+		- What if it's related
 - ###### 11:59
 	- I'm so sleepy it's insane. Maybe an hour or two with alarm? It's just awful to function like that. 
 - ###### 10:31
