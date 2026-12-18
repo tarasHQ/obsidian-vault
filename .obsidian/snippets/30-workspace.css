@@ -133,3 +133,8 @@ input.metadata-property-key-input {
 .workspace-tabs .workspace-leaf-content .view-content {
     padding-bottom: 0px;
 }
+
+/* Hides buttons on empty state window (new note, new base, new canvas, etc.) */
+.empty-state-action-list{
+    display: none !important;
+}

@@ -50,6 +50,14 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 02:44
+	- **A bed monitor**
+		- Kinda interesting idea. The issue is scaling. If I make it smaller - would be unreadable on video. 
+		- I want to record this live. To keep the idea that my thoughts are visible in real time. But
+- ###### 01:17
+	- Got another idea. To have a "bed monitor" to reduce friction of writing dream, and to maybe be able to write some of my thoughts in bed + to cover learning by reading (a bit), since I would be able to read laying down and easily have access to obsidian on proper monitor. ipad keyboard layout is damn awful. So I don't really want to use it. 
+- ###### 01:11
+	- Two ways here. Brute force into the work. Or meditate on it until something will shine forth with meaning. 
 - ###### 00:52
 	- Don't want to get into that work... 
 	- It seems like I can't handle unpredictability. Because like this project very well may need a thousand decisions and I know very little about everything I'm working with. So I'm paralyzed. Again. 
