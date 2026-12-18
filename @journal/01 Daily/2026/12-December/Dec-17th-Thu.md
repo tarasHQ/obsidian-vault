@@ -50,14 +50,66 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 07:40
+	- **How to proceed**
+		- Ok, so what's the issue? I have no experience with mpv, little with python, and almost non with py qt6 gui library. So I don't even now where to get started. 
+		- What I can? How I can get started? 
+		- Well, what workflow would look like? Well...
+		- I open the app. It starts with file picker. In that file picker I open my network location, pick files that I'll work with. Then it creates ramdisk based on the size of those files combined. And copies them there. So it won't use ssd resource. And then opens up main GUI with player, timeline and a few simple controls I guess. 
+		- Worst thing is that I forgot all the details I discussed previously. 
+		- Next part would be review. 
+			- Marking blackout(or delete)/mute portions of video, if there's any with sensitive information.
+			- Marking out chapters for youtube video probably as single hotkey + popup window that asks for name of the chapter
+			- Setting wake up marker. So the initial timelapse gets whole day, but 2x recording of the day starts from waking up. No need to speed up those. 
+			- But... well... I can speed up... nah. I won't go there, I mean I won't have hybrid speed up of the video. I want consistency here. 
+			- So you have timelapse and then you have normal x2 speed. 
+- ###### 07:32
+	- It's something different. Something that manifests as this "wall". Fuck, I don't even want to walk-reflect on this BS. Fucking hate it, because chances are - if I didn't waste time on this fucking BS - I would've been finishing this project by this time. But no. For some stupid reason it must feel as if I have to shoot my feet and I just can't proceed. 
+	- Makes me really angry. Like have visions where I just destroy everything in my room. Kick pc. Break tv. Absolute rage. 
+	- Fuck it. If no - then no. Ok. Won't get indulgence either. Fuck you, whomever thinks that I need this fucking invisible barrier in my mind. 
+	- Or no. Fuck you on even higher level. I will do this in spite of your wishes. So you can go fuck yourself with that barrier. 
+- ###### 07:15
+	- Now porn comes to mind again. Like just do anything to NOT keep fighting this damn wall. 
+	- It's so stupid it's insane. Why it creates so much of damn friction? 
+	- I'm actually getting angry for this. What the fuck is this? I just can't move beyond this fucking obstacle. 
+- ###### 07:12
+	- Ok. I bit more than I can chew. Solution is to not keep biting the same piece. But to cut it in smaller pieces. Why such simple solution feels so foreign though? 
+- ###### 06:56
+	- I just want to give up by this point. It's too much. I can't process everything at once. 
+- ###### 06:31
+	- It sucks. It was 50, now it's like 200. Feels awful. Like how can I approach this, especially knowing that half of those decisions depends on the other half. 
+- ###### 06:20
+	- Again getting overwhelmed. Fucking hell it's frustrating... 
+	- Why the hell my brain has to process like 50 decisions ahead of the time... 
+- ###### 05:20
+	- **7th day**
+		- In Exodus they touched on 10 commandments. And they read about sabbath on 7th day. I can't figure it out. They'll expand on it on the next lecture, I hope. But does it mean I can like... like obvious shortcut is "indulgence day". Because you shalt not work. And the work is sacrificing the present for the future. So what else is then? 
+		- To watch a movie - seems like a good one. Read fiction, too? But like learning/studying is work. Praying is work (as well as practicing faith generally). So I don't really understand the boundaries there. 
+		- Prager had interesting point in one of his videos. If you can't stop working on 7th day, then you're the slave to the work. Which also means, and I'm guessing here, you're a tyrant too. So by not working on the 7th day - you're simultaneously stop being a slave and a tyrant. Which is kinda good. But I don't really know what exactly not working means.
+		- Sweets and porn, I think, ideally should be out of the question. Like even if I have it once - it's really hard to not continue having it. Games on another hand. It's basically a definition of non-work. Call and talk a bit with my dad. Sleep longer. Youtube? Meh. Ok, it takes too much time. 
+		- The main idea here is that all commandments are equally important (I assume), which means that resting on 7th day is as important as not killing people. Which means it's REALLY important. But my previous attempts, where I just watch youtube, jerk off, eat sweets and indulge as much as I can - were also a failure, because I was becoming a slave, but to another tyrant. So I need to figure out something to remember that I have some freedom from work. But also to avoid indulgence loops. 
+- ###### 03:58
+	- What causes this is complexity from the project on processing videos. I mean new iteration of processing videos. That's complex. Lots of unknowns. 
+	- And I'm even struggling to start. Because Peterson's advice to reduce the task until you're willing to actually do it - kinda not really working, because I don't even want to think about reducing the task. This damn lack of necessity. 
+	- Ok, f-it. Food recharges me sometimes. I'll try that. See where it leads. 
+	- So tired of this shit though... it's a major PIA. Like the task feels as if someone gave me a task I couldn't do, and at the same time said that they'll shoot someone if I won't complete that task. So I'm instantly giving up and going on meta level to change rules of the game, instead of confronting the task head-on. 
+	- At least one thing is positive here - is that it's the pattern of the behavior, and not like me trying to push some agenda on my whole psyche.
 - ###### 03:39
-	- 
+	- Want sweets. And pretty sure will want porn sooner than later. That's a problem. Didn't want those when was figuring out that "bed monitor" thing. That was meaningful. 
+	- No means no. Like the more I think about it - the more I'm inclined to do it. I threw it in the trash, but that's kind of thrash that isn't "dirty". There's like cardboard boxes, old gloves, wrappers, stuff like that. So I can get it back without like problems. But that would be walking back on the sacrifice. Nasty business. 
+	- **The issue with sweets though**
+		- ... is that I think I understand why I forget it. Because I overeat. If I don't overeat - then it's pretty nice and enjoyable, and that's what I'm nostalgic about. 
+		- And the real issue isn't gluttony. But I think that if I'll eat those - current tension will disappear, and it will, because I'll stop caring. But that won't end up in anything good. I will have a few of those. Then I'll think about a tea and a movie with a few more. And 2 hours later I'll find myself back in the same meaningless suffering I was running from. And probably the porn will happen as well. So what I'm salivating right now for, is tension/pain relief, to drop the rest of the day in the bliss of the animalistic unconscious where I don't have to be afraid about the future. 
+		- Ate 4 hours ago. So approaching time for the next meal. 
+		- With sweets - all I can do is to stop considering it. Bring more psychic energy on the side of "hell no". 
+			- Yeah. I start to think that maybe there's a way to moderate(again), but no, there isn't. I thought that it's weak, to hide the sweets and pretend they're not there. But it's where all the fighting is happening. So that's strong as long as I make a decision. And not consider workarounds and loopholes. 
 - ###### 02:44
 	- **A bed monitor**
 		- Kinda interesting idea. The issue is scaling. If I make it smaller - would be unreadable on video. 
 		- I want to record this live. To keep the idea that my thoughts are visible in real time.
 		- Ok. Perfect. Css snippets allow for popup window to have different styles. So I reduced font size and some other UI elements. Now the question is about the layout. Horizontal vs vertical.  Horizontal. Search on the side. When/if I start learning + analysis/reflections in obsidian - side by side layout wins too because...
 		- The issue is that those side panels are not there on side by side layout. They're linked to the main window. 
+		- But I'll keep it like that for now. It does 95% of the job at the moment. Need to see how it'll be in practice. 
 - ###### 01:17
 	- Got another idea. To have a "bed monitor" to reduce friction of writing dream, and to maybe be able to write some of my thoughts in bed + to cover learning by reading (a bit), since I would be able to read laying down and easily have access to obsidian on proper monitor. ipad keyboard layout is damn awful. So I don't really want to use it. 
 - ###### 01:11
