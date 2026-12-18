@@ -50,6 +50,9 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 07:55
+	- Nah, it's bs. There's no complexity. I just don't want to do it. Plain and simple. I don't believe in its importance. Which means I don't believe in the importance of that whole taras.life project. So yeah. It's all BS. I believe in my death. That's the only thing that is reliable and predictable. It will happen. Unlike these fucking projects that have a life of their own. Will I end this fucking thing or spend a year avoiding this BS? 
+	- Ok, I'll go to sleep. Because like I see that now it's either that or indulgence. I just can't work on it for some reason. Just can't. 
 - ###### 07:40
 	- **How to proceed**
 		- Ok, so what's the issue? I have no experience with mpv, little with python, and almost non with py qt6 gui library. So I don't even now where to get started. 
@@ -62,7 +65,12 @@ OVERVIEW_FOR_VIDEO
 			- Marking out chapters for youtube video probably as single hotkey + popup window that asks for name of the chapter
 			- Setting wake up marker. So the initial timelapse gets whole day, but 2x recording of the day starts from waking up. No need to speed up those. 
 			- But... well... I can speed up... nah. I won't go there, I mean I won't have hybrid speed up of the video. I want consistency here. 
-			- So you have timelapse and then you have normal x2 speed. 
+			- So you have timelapse and then you have normal x1.5-2 speed from the waking up to the falling asleep. 
+		- Third part - encoding
+			- create timelapse, create 2x part of the day, maybe even render timeline overlay that is synced with youtube chapters. 
+		- Fourth part - upload/publish. 
+		- That would be enough. 
+		- For now - ...fuck I'm sleepy... - for now I'll focus on... on what? on on on on... on the first part. 
 - ###### 07:32
 	- It's something different. Something that manifests as this "wall". Fuck, I don't even want to walk-reflect on this BS. Fucking hate it, because chances are - if I didn't waste time on this fucking BS - I would've been finishing this project by this time. But no. For some stupid reason it must feel as if I have to shoot my feet and I just can't proceed. 
 	- Makes me really angry. Like have visions where I just destroy everything in my room. Kick pc. Break tv. Absolute rage. 
