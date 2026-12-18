@@ -50,10 +50,14 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 03:39
+	- 
 - ###### 02:44
 	- **A bed monitor**
 		- Kinda interesting idea. The issue is scaling. If I make it smaller - would be unreadable on video. 
-		- I want to record this live. To keep the idea that my thoughts are visible in real time. But
+		- I want to record this live. To keep the idea that my thoughts are visible in real time.
+		- Ok. Perfect. Css snippets allow for popup window to have different styles. So I reduced font size and some other UI elements. Now the question is about the layout. Horizontal vs vertical.  Horizontal. Search on the side. When/if I start learning + analysis/reflections in obsidian - side by side layout wins too because...
+		- The issue is that those side panels are not there on side by side layout. They're linked to the main window. 
 - ###### 01:17
 	- Got another idea. To have a "bed monitor" to reduce friction of writing dream, and to maybe be able to write some of my thoughts in bed + to cover learning by reading (a bit), since I would be able to read laying down and easily have access to obsidian on proper monitor. ipad keyboard layout is damn awful. So I don't really want to use it. 
 - ###### 01:11
