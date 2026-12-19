@@ -8,37 +8,6 @@ journal-date: 2026-12-18
 ```
 
 ---
-
-```meta-bind-button
-label: Remove Night Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### NIGHT CHECKLIST
-	- [ ] Check audio delay to webcam
-	- [ ] Check TickTick schedule (correct day, scheduled)
-	- [ ] Set time of next sleep for stager timer.
-	- Obsidian
-		- [ ] Write overview of the current day
-		- [ ] Create journal for the next day
-		- [ ] Make sure all day's reflections are linked artifacts
-		- [ ] Delete Dream Analysis block if empty
-		- [ ] Delete other blocks if empty
-	- [ ] Night scene
-	- [ ] Check IP cam (quality, delay)
-		- [ ] Enable sleep blur
-	- [ ] monitor OFF (seems like keeping on makes him die faster)
-	- Cat
-		- [ ] Clean up cat's litter box
-		- [ ] Food + plate is in my room at the shelf 
-			%%(to feed right away and not be distracted by her)%%
-	- [ ] Make sure there's tomorrow's food out of the freezer.
-
----
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
 ## OVERVIEW
@@ -50,14 +19,27 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 11:13
+	- Welp. It all started with porn. I knew it. And still voluntarily went into it. 
+	- And then I was watching only youtube shorts. For like what, I don't even know. 12 hours straight or something? 
+	- But also I pretty soon reached "satiation" in those shorts. But also it was medical stuff on doctors treating patients with heart attacks. And also firemen's FPV footage. That collided me with the reality. I suddenly got brief perspective of vulnerability of my position. That just killed my good faith work completely. I just gave up to have the relief of the animalistic unconscious. 
+	- I don't know what to do. I'm tired and sleepy right now and highly satiated on food/sex/curiosity. So it's a mix of things that kills that behavior of seeking dopamine hits. And it's easy to say "NO MORE". But when I'll wake up - it all will be back. 
+- ###### 18:40
+	- Yeah... Don't know how this stuff works. Don't have good reasons not to. Like those I have is reasoning. Too complex to have any value in the fight against the limbic system. 
+	- My assumption was correct. I kinda not care anymore. Big question though - is if I cared before the porn. Because I didn't do this earlier. So maybe it's not porn, but something that leads to porn and happens sooner? Don't know. It is what it is. But also now want to sleep. Wouldn't mind a pizza or sweets. Yeah... How easily everything can go sideways. 
+- ###### 18:06
+	- Thinking again about a bit of indulgence. Just can't get it out from me... But that's the issue - where there's "a bit" - there's "a lot". Those come together. 
+	- Though this time the urge comes from good progress. Like things are good. Soon I have to eat. And before that is a good time for porn. It's just... Porn kills this state of "good". 
+- ###### 17:17
+	- Hard. Constantly fighting with urge to jerk off. But moving. Seems like there's strong correlation. Like I can work productively when I have these kind of urges. Yeah, it seems like a pattern is there. 
 - ###### 15:39
-	- 
+	- Yeah, same complexity as before, but dreams did something. Also writing them down - strengthen their effect. And now I'm kinda willing to work joyfully (not massively, but it's not a damn torture either)
 
 ---
 
 ## DREAMS
 
-### Dream #1 - On the hill with my school's crush
+### Dream #1 - On the hill with my schooltime's crush
 
 So. The Anima again. School's crash. 
 I was driving those big tractors that turn by turning the chassis not the wheels. 
