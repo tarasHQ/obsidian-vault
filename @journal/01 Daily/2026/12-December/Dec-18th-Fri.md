@@ -1,4 +1,64 @@
-**On the hill with my school's crush**
+---
+journal: Daily
+journal-date: 2026-12-18
+---
+
+```journal-nav {fold}
+
+```
+
+---
+
+```meta-bind-button
+label: Remove Night Checklist
+style: default
+icon: trash-2
+cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
+action:
+  type: js
+  file: _static/scripts/meta-bind/journal-remove-checklist.js
+```
+- ##### NIGHT CHECKLIST
+	- [ ] Check audio delay to webcam
+	- [ ] Check TickTick schedule (correct day, scheduled)
+	- [ ] Set time of next sleep for stager timer.
+	- Obsidian
+		- [ ] Write overview of the current day
+		- [ ] Create journal for the next day
+		- [ ] Make sure all day's reflections are linked artifacts
+		- [ ] Delete Dream Analysis block if empty
+		- [ ] Delete other blocks if empty
+	- [ ] Night scene
+	- [ ] Check IP cam (quality, delay)
+		- [ ] Enable sleep blur
+	- [ ] monitor OFF (seems like keeping on makes him die faster)
+	- Cat
+		- [ ] Clean up cat's litter box
+		- [ ] Food + plate is in my room at the shelf 
+			%%(to feed right away and not be distracted by her)%%
+	- [ ] Make sure there's tomorrow's food out of the freezer.
+
+---
+%%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
+
+## OVERVIEW
+%%Block to easily skim through journal entries and remember/identify which day it is based on key things that happened%%
+OVERVIEW_FOR_VIDEO
+
+---
+
+## TIME LOG
+[[../../../_capturing/ideas|capture ideas]]
+`BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 15:39
+	- 
+
+---
+
+## DREAMS
+
+### Dream #1 - On the hill with my school's crush
+
 So. The Anima again. School's crash. 
 I was driving those big tractors that turn by turning the chassis not the wheels. 
 I was driving through some dirt roads, and found here near some random house. It was evening. 
@@ -25,7 +85,7 @@ These kind of dreams give me that faith I'm longing for so much. It's just I don
 But also there's a strong side of Beatrice, who gives me hope and faith and brings me to the light. So maybe I'll leave it at that. No relationships are possible for me, especially with the girl's image that the Anima is using to be represented by. So there's no point in trying to develop this further into seeking relationships/intimacy/human's touch. 
 
 
-**The bottom floor**
+### Dream #1 - The bottom floor
 I remember this poorly. But I was with my dad, in his apartments. There was some tension between us. But there was this scene, where I got terrified by his action. He said now I won't see him anymore because I must go on the bottom floor (we were on like 5th). And he threw a few bags/cases there through the opening between stairs. 
 And I was afraid because of the inevitability of his words. It was like as if in real life he called me right now, and said - no more support or housing, you're getting on the streets right now and you must figure out a way to get back to this. 
 
