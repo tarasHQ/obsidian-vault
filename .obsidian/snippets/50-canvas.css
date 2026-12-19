@@ -140,3 +140,9 @@ That's why I hide that class. Moving/editing nodes still work */
 .canvas .markdown-preview-view:has(.bases-view)::-webkit-scrollbar {
     display: none !important;
 }
+
+/*----------------*/
+
+.canvas-group-label.mod-foreground-light{
+    color: var(--text-normal) !important;
+}

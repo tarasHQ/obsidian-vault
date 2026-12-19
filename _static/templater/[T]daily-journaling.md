@@ -85,7 +85,7 @@ OVERVIEW_FOR_VIDEO
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
-![[_attachments/Dec-18th-Fri-20261219112448917000.avif|750]]
+![[_attachments/Dec-18th-Fri-20261219112448917000.avif|402]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
 - 
 ==REPEAT The Project is dead. Website is priority. Stay in tension by avoiding indulgence==

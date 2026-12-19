@@ -1,0 +1,49 @@
+{
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	},
+	"nodes":[
+		{"id":"fe5a953ab6c80959","type":"group","x":-620,"y":-300,"width":600,"height":920,"color":"#535e2c","label":"Preparation"},
+		{
+			"id":"581a10a83cc1ee7e",
+			"type":"text",
+			"text":"# New Iterations\n- Recordings\n- Schedule",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":-500,
+			"y":-260,
+			"width":360,
+			"height":140
+		},
+		{
+			"id":"e49a864e385eb597",
+			"type":"text",
+			"text":"# Fitness\n- Consider it\n- Exercising & Cold Shower",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":-500,
+			"y":-80,
+			"width":360,
+			"height":140
+		},
+		{
+			"id":"53cfad1f428996c3",
+			"type":"text",
+			"text":"# Learning\n- Consider creating first bad draft of the learning system",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":-500,
+			"y":100,
+			"width":360,
+			"height":180
+		}
+	],
+	"edges":[]
+}

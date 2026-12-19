@@ -16,54 +16,71 @@ OVERVIEW_FOR_VIDEO
 
 ---
 
->[!tldr] CONTEX
->Sleep Duration - **0:00**
-> 
->Time Spent in Bed - **TODO**
-> 
->Approx. Compensation of Dreams - **TODO**
-
----
-
-## CREATED ARTIFACTS
-- 
-
----
-
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
-![[_attachments/Dec-18th-Fri-20261219112448917000.avif|750]]
+![[_attachments/Dec-18th-Fri-20261219112448917000.avif|403]]
 ==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- 
+- ###### 23:43
+	- Decided to try to mute when eating. Those lectures copyrighted and behind the paywall, so I was thinking for a bit if there's any moral wrongdoing, since it's like poorly re-recorded 10-15 minutes cuts while 70% of it stays in my headphones - but still felt a bit wrong. 
+	- Next one is that excalidraw chart/map/graph/whatever above. Want to test it. Like to have some very basic path with high level goals. Or not path. Direction. 
+- ###### 23:14
+	- **On my pridefulness**
+		- I was thinking today about my pride. And how I despised the livesync plugin - but I had like 0 issues in the last what, 10 days? So it's good enough, and it already saved me like 10$ and brought some features that obsidian sync doesn't have.
+		- If in my pridefulness I would've deleted it and went back to obsidian sync - I would actually be at the worst place. Same for Quartz. 
+		- I just want to lock that down. I'm grateful for those products. 
+- ###### 22:56
+	- **What if Games are tied to the spirit of play?** 
+		- What if when I have urges to play games during work - it signifies that there's a path where I can involve play in the work and make it much more enjoyable and meaningful?
+- ###### 21:50
+	- Woke up
+- **Pre-sleep reflections**
+	- **How to know what I do is good?**
+		- You imagine meeting old friends. And you're not ashamed for having your life on camera like that with all the porn, gluttony, etc., issues. Like that even justifies kinda you're miserable situation in life. BUT - as long as you bring porn or sweets or youtube... All meaning and hope instantly disappear. 
+		- So that's how you can orient in the most basic way. Because in current state recording my life feels meaningless too. So I need to learn to discriminate it properly, to see what caused by the negative complex, and what by the positive one. 
 
 
 ---
 
 ## DREAMS
 %%Don't fix errors to make it low-friction%%
-### Read First
-- **WRITE THEM DOWN**. if you don't want to analyze them - the best next thing is to just write them down and re-live while you're doing so. This increases their effectiveness.
-- **Goal** of the dream isn't only to show you the answer, but also to give meaning to the answer through the story. Peterson's "story" from his Maps of Meaning work. 
-- Not all dreams will **click**.  As LLM put it - drill-sergeant's dream isn't supposed to give me chills. 
-### Tips
-- `First sentence and last sentence - where the dream is directed?`
-- `Ignore mistakes, formatting, structure, goal is to capture the raw fleeting dream without being distracted by all of it`
-- `What you feel when you go/are there in real life?
-- `If it's unreachable/unknown - how would you feel being there in real life?`
-- `Is feeling positive/negative?`
-- `Why would dream use this location/environment and not other ones?`
-- `Why that figure there, how situation would unfold without that figure?`
-- `Is it positive or negative figure, how you feel about them, which emotions comes up? `
-- `Can it be the Shadow, or the Anima?`
-- `Is it internal representation or external relationships?`
-- `If there's particularly rememberable scenes - analyze why they're rememberable, what's their charge, what's so valuable in them, what they're hinting on? `
-- `How it starts and how it ends establishes the direction/tendency of the dream which gives another perspective on it.`
-- `Direction is overlapping with compensation, but you should focus on positive/negative property`
-- `Aftertaste of the dream. Feeling about the dream as a whole.`
-- `Your ego was one-sided recently - where/when it might've been like that?`
-- `If dream is repeatable - then there's reoccuring tendency to behave in a certain manner - find it, look in the past for a pattern, not a one-off fluke`
-- `Which type of compensation is present? Does it inspire you? Does it deflate over-inflated ego? or does it confronts wrong actions/attitude by showing dreams into opposite direction?`
-- `Keep remembering that it shows you blind spots, so the answer isn't what's obvious, because you already see it. You must approach compensation from unexpected angle. `
 
-### Dream #1 - NAME
+### Dream #1 - Military and unknown
+- Remember poorly this one. 
+- I was in US army bootcamp. 
+- There was like "challenges" I was passing through. with respect and honesty. Was getting friends with some of the people here.
+- Some girl was last, I was respectful to her. Like I remember that. I was almost last but I gave a lot of headstart to all of them. Don't remember why. 
+- hen got entangled with some shit  with federal agents that were sweating profusely because of temperature outside. 
+- That happen when we started to do physically exhaustive exercises. 
+- I looted a nearby building. Then I drove us (me and 2 agents M and F) to bootcamp. Then they disappeared in some portal. I came back. Said sorry to the officer that was there. Said genuinely that was called by those agents. 
+- People were in one massive tent showering. Lots of foam. Some were in underwear and some don't.  I was in underwear but also was considering breaking through shyness. 
+- Some also were continuing pushing ups for some reason. 
+- There was also Habib guy, from MMA/UFC whatever. 
+
+### Dream #2 - Acting childishly
+- I was on football match but if it was in Dune setting. I remember I was flying with that suspensor belt. Above the game. 
+- It was like a football game. Lots of people around it. I was kinda at borderline of breaking breaking rules and getting in trouble bur this flying around thing. 
+- Then someone attacked the game, and I was first to notice and first to attack. Felt good when I was applying my "powers" to the right thing.
+- Very poor remembrance. 
+
+### Dream #3 - Dark Souls
+- Then it kinda moved into souls-like setting. Where I was moving through some dungeon full of different enemies that tried to kill me. 
+- I can swear there was something that represented the devouring mother either in body or in the air. 
+- **The prayer** - I remember I got the idea that I need a prayer to not loose faith as I was walking into the "dungeon" 
+	- And that prayer was on Ukrainian and started from "I'm believing in God, single"
+	- That feels like a very strong hint by the unconscious to pray when my faith is in doubt and I start to indulge. 
+- So I was moving through it, killing enemies, upgrading  my equipment.
+- But then I got stuck for some reason. And got killed. Like I saw inevitability of death.
+- Spawned butt naked at the dungeon entrance. Well, it wasn't a dungeon though. It's like a location with enemies. 
+	- Above ground. What's interesting is that it was partially in a obelisk. If that's the right word. Is it monument Washington in dc?  It was like that. 
+- the obelisk was fallen and I was like moving inside of it killing enemies and getting loot
+	- kinda as if it was symbolical to lost faith/hope. There's no united structure pointing up. So then internally there's now heroes and friends and foes. And some want to go up, and some don't. 
+- So yeah, got killed. Then tried to run to my dead body to loot it before it disappeared. 
+- Was tough. Got poisoned on the way. but reach it.
+- Now - here's interesting thing. At first I didn't saw my "loot" chest. 
+- But there was this circular thing. Looked like a plate for food. with diameter of like 10 meters. And my loot was hidden in it. Like got stuck in the textures. But I was been able to loot it. And also found out there's many such chests hidden in that plate with lots of valuable loots from other dead players that didn't find their chest. 
+- And I looted a lot of stuff. But then the fight came to me. That "devouring mother" mob yelled something at me and I had to fight with subpar things because when I looted my chest - I got random equipment from inventory, instead of restoring what I had before dying. 
+	- This is a stupid Dune: Awakening bug. I played it 2-3 days ago. So dream still uses its symbolism. But also it feels like on purpose.
+- Whole flow of the dream is as if my current struggle. In previous indulgence binge I got killed. Then respawned but naked and tried for a lot of days to get back what I had before indulgence binge. yesterday-today got poisoned and almost fell into another binge loop. Found my stuff, but still wasn't in the best position to fight. 
+- But what it compensates? action. Fight/military/gear/prayer - all those are action oriented. 
+- So that's why I woke up and wanted to write dreams so easily. And also it's a bit because of the "bed monitor", which was a damn good idea. 
