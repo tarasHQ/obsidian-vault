@@ -7,6 +7,37 @@ journal-date: 2026-12-19
 
 ```
 
+```meta-bind-button
+label: Remove Night Checklist
+style: default
+icon: trash-2
+cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
+action:
+  type: js
+  file: _static/scripts/meta-bind/journal-remove-checklist.js
+```
+- ##### NIGHT CHECKLIST
+	- ==MOVE RECORDINGS TO UTC TIMESTAMPS==
+		- and place non-utc ones in another folder, to not mix with older ones.
+	- [ ] Check audio delay to webcam
+	- [ ] Check TickTick schedule (correct day, scheduled)
+	- [ ] Set time of next sleep for stager timer.
+	- Obsidian
+		- [ ] Write overview of the current day
+		- [ ] Create journal for the next day
+		- [ ] Make sure all day's reflections are linked artifacts
+		- [ ] Delete Dream Analysis block if empty
+		- [ ] Delete other blocks if empty
+	- [ ] Night scene
+	- [ ] Check IP cam (quality, delay)
+		- [ ] Enable sleep blur
+	- [ ] monitor OFF (seems like keeping on makes him die faster)
+	- Cat
+		- [ ] Clean up cat's litter box
+		- [ ] Food + plate is in my room at the shelf 
+			%%(to feed right away and not be distracted by her)%%
+	- [ ] Make sure there's tomorrow's food out of the freezer.
+
 ---
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
@@ -21,6 +52,8 @@ OVERVIEW_FOR_VIDEO
 ![[_attachments/Dec-18th-Fri-20261219112448917000.avif|403]]
 ==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 05:55
+	- So much nuances pop up. But that's why I'm glad I'm using my project to develop things. Keeps me in check and control, and I can cover those nuances instead of stumbling on them during usage of the product...
 - ###### 03:29
 	- **The Flows**
 		- I'm still a bit "meh" with those llm flows I developed. It seems like this discuss tool approach turned out to be much more interactive. Flows were kinda overlapping I guess? Or maybe too tedious for me to handle in this current vulnerable state? 
