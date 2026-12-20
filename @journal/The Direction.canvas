@@ -4,11 +4,13 @@
 		"frontmatter":{}
 	},
 	"nodes":[
-		{"id":"fe5a953ab6c80959","type":"group","x":-620,"y":-300,"width":600,"height":920,"color":"#535e2c","label":"Preparation"},
+		{"id":"fe5a953ab6c80959","type":"group","x":-540,"y":-280,"width":440,"height":520,"color":"#535e2c"},
+		{"id":"63c8b23cb929cbaf","type":"group","x":500,"y":-280,"width":440,"height":520,"color":"5"},
+		{"id":"7bf458fc1f975433","type":"group","x":-20,"y":-280,"width":440,"height":420,"color":"5"},
 		{
 			"id":"581a10a83cc1ee7e",
 			"type":"text",
-			"text":"# New Iterations\n- Recordings\n- Schedule",
+			"text":"### New Iterations\n- Recordings\n- Schedule",
 			"styleAttributes":{
 				"border":null,
 				"textAlign":"center"
@@ -19,31 +21,158 @@
 			"height":140
 		},
 		{
+			"id":"b8f21577a0422ff1",
+			"type":"text",
+			"text":"## Catching-up & Preparation",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-540,
+			"y":-340,
+			"width":440,
+			"height":60
+		},
+		{
 			"id":"e49a864e385eb597",
 			"type":"text",
-			"text":"# Fitness\n- Consider it\n- Exercising & Cold Shower",
+			"text":"### Fitness\n- Exercising & Cold Shower",
 			"styleAttributes":{
 				"border":null,
 				"textAlign":"center"
 			},
 			"x":-500,
-			"y":-80,
+			"y":-100,
 			"width":360,
-			"height":140
+			"height":100
 		},
 		{
 			"id":"53cfad1f428996c3",
 			"type":"text",
-			"text":"# Learning\n- Consider creating first bad draft of the learning system",
+			"text":"### Learning\n- Consider creating first bad draft of the learning system",
 			"styleAttributes":{
 				"border":null,
 				"textAlign":"center"
 			},
 			"x":-500,
-			"y":100,
+			"y":20,
 			"width":360,
 			"height":180
+		},
+		{
+			"id":"3af7c437820a6865",
+			"type":"text",
+			"text":"## The Website",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-20,
+			"y":-340,
+			"width":440,
+			"height":60
+		},
+		{
+			"id":"7952d41b7daa01be",
+			"type":"text",
+			"text":"## Getting Public",
+			"styleAttributes":{"textAlign":"center"},
+			"x":500,
+			"y":-340,
+			"width":440,
+			"height":60
+		},
+		{
+			"id":"ba6000454dd254c0",
+			"type":"text",
+			"text":"### The Search",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":20,
+			"y":-260,
+			"width":360,
+			"height":100
+		},
+		{
+			"id":"fb342c3575cb8a1d",
+			"type":"text",
+			"text":"### Finetuning",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":20,
+			"y":0,
+			"width":360,
+			"height":100
+		},
+		{
+			"id":"22552a6210597fbc",
+			"type":"text",
+			"text":"### Reddit Promotion",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":540,
+			"y":-260,
+			"width":360,
+			"height":100
+		},
+		{
+			"id":"e2762f01e8052aaa",
+			"type":"text",
+			"text":"### Crossroads\n- Either it works or doesn't. Based on evaluation - figure out what's next",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":540,
+			"y":0,
+			"width":360,
+			"height":180
+		},
+		{
+			"id":"ac0fab088359ecbb",
+			"type":"text",
+			"text":"### Evaluation",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":540,
+			"y":-130,
+			"width":360,
+			"height":100
+		},
+		{
+			"id":"4f02d6edcb808a8e",
+			"type":"text",
+			"text":"### The Comments",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":20,
+			"y":-130,
+			"width":360,
+			"height":100
 		}
 	],
-	"edges":[]
+	"edges":[
+		{
+			"id":"b732cd6603dc2859",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b8f21577a0422ff1",
+			"fromSide":"right",
+			"toNode":"3af7c437820a6865",
+			"toSide":"left"
+		},
+		{
+			"id":"60160eb3ac5b6ad0",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"3af7c437820a6865",
+			"fromSide":"right",
+			"toNode":"7952d41b7daa01be",
+			"toSide":"left"
+		}
+	]
 }

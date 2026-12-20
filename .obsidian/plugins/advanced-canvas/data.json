@@ -49,7 +49,7 @@
   "betterExportFeatureEnabled": true,
   "betterReadonlyEnabled": true,
   "hideBackgroundGridWhenInReadonly": true,
-  "disableNodePopup": true,
+  "disableNodePopup": false,
   "disableZoom": false,
   "disablePan": false,
   "readingModeFixEnabled": false,

@@ -21,6 +21,10 @@ OVERVIEW_FOR_VIDEO
 ![[_attachments/Dec-18th-Fri-20261219112448917000.avif|403]]
 ==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 00:36
+	- **Indulgence**
+		- I just have to blindly trust that it's bad when urges arrive. Because reality is that those urges have a point - I need pain relief, I need to fall into animalistic unconscious and just forget about the future. 
+		- And only way to resist it - is just a blind faith. Because all those "rational" reasons fall short compared to the massive wave of destructive meaning towards indulgence.
 - ###### 23:43
 	- Decided to try to mute when eating. Those lectures copyrighted and behind the paywall, so I was thinking for a bit if there's any moral wrongdoing, since it's like poorly re-recorded 10-15 minutes cuts while 70% of it stays in my headphones - but still felt a bit wrong. 
 	- Next one is that excalidraw chart/map/graph/whatever above. Want to test it. Like to have some very basic path with high level goals. Or not path. Direction. 
