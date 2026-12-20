@@ -6,39 +6,6 @@ journal-date: 2026-12-19
 ```journal-nav {fold}
 
 ```
-
-```meta-bind-button
-label: Remove Night Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### NIGHT CHECKLIST
-	- ==MOVE RECORDINGS TO UTC TIMESTAMPS==
-		- and place non-utc ones in another folder, to not mix with older ones.
-	- [ ] Check audio delay to webcam
-	- [ ] Check TickTick schedule (correct day, scheduled)
-	- [ ] Set time of next sleep for stager timer.
-	- Obsidian
-		- [ ] Write overview of the current day
-		- [ ] Create journal for the next day
-		- [ ] Make sure all day's reflections are linked artifacts
-		- [ ] Delete Dream Analysis block if empty
-		- [ ] Delete other blocks if empty
-	- [ ] Night scene
-	- [ ] Check IP cam (quality, delay)
-		- [ ] Enable sleep blur
-	- [ ] monitor OFF (seems like keeping on makes him die faster)
-	- Cat
-		- [ ] Clean up cat's litter box
-		- [ ] Food + plate is in my room at the shelf 
-			%%(to feed right away and not be distracted by her)%%
-	- [ ] Make sure there's tomorrow's food out of the freezer.
-
----
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
 ## OVERVIEW
@@ -52,8 +19,73 @@ OVERVIEW_FOR_VIDEO
 ![[_attachments/Dec-18th-Fri-20261219112448917000.avif|403]]
 ==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- ###### 08:25
-	- 
+- ###### 10:09
+	- **Watching Exodus is a dialog**
+		- I feel weird if I have to do socially inacceptable things behind the table talking with other people. Like pulling underwear down. Picking my nose. Itch an ear, if that's correct way of saying. "Relocating" balls from an uncomfortable position. 
+		- And when I do things like that - it subtly feel as if I was behind that table with them acting improperly. And now I see that I try to avoid that behavior. Increasingly. 
+		- Camera also adds a pressure here. Because you can't do those silently. It's explicit. Which makes it even more shameful. 
+		- So it's just an interesting insight that even though I'm not there - my brain acts as if I was there. And if I pick a path "do whatever you want to do, it's not real, you're not there" - then it may also bite me in the ass unconsciously. It's weird, but I just want to lock that down on paper.
+- ###### 09:14
+	- **The Sabbath**
+		- acknowledging, breather, beginning
+		- Ok, so in Exodus lectures they touched the sabbath commandment. 
+		- Prager had it pretty restrictive (for my case) - it's sitting with the family and talking. They also added that usually it's morning fasting, church and then a meal with the family. Play came up as well. Again - with family and I guess friends/close friends. 
+		- Prager said that he didn't even consider visiting a sports event with kid as good as being one to one, face to face with them. Like he knows it's not holy. And I have suspicion that it's his Daemon suggests this, as it does for me.
+		- **Cheap indulgence**
+			- So it's not "I'll eat sweets, jerk off, watch youtube and will dissolve in the animalistic unconscious" - for sure it's wrong and as unholy as it gets. Especially because of the one thing - I hate it, if we get genuine and shed highly dopaminergic compulsive behavior. Like new insight is that I know that I build fantasies that aren't representative to the real thing. Nowhere near it. I can order a good amount of sweets for the day. Like a kilo. Which is insanely a lot, but doesn't seems like it. Nonetheless, I was catching myself that this becomes meh at like 1/5th of what I ordered. By the time of 3/5 is eaten - it's torturous compulsive behavior. 
+				- So based on this alone - I can clearly say why it's unholy. If I would've been able to moderate it - then maybe. But besides that - no. 
+				- Like for what it's worth - at least don't jerk off or indulge in other nasty habits especially on the Sunday. So the rule actually is reversed.
+		- **But what to do then?**
+			- **God is ideal** 
+				- And I think that commandments are an ideal as well. Which means it's not reachable but approachable. I can't go to church nor want to. I can't go sit with my family, because I only have dad, he is living a bit far away, transport is dangerous for me as well, and we're not people that can talk for hours. I tried - he just dodges. You know, I can't speak, but can listen - he can speak but can't listen. So it's one sided usually. As result I have nothing to do that would be properly holy. Like it's just a no brainer on like 50 different levels - that. won't. work.
+			- **Doable things**
+				- I can approach that ideal of the Sabbath through things that I could do, that I would do, which are at least not unholy. 
+				- So what do I think is good to have on the Sunday. 
+					- **I'm neither a slave nor tyrant**
+						- To remember that slaves don't have "sundays", which implies that tyrants don't allow sundays. And obviously I have both in me. The Slave and the Tyrant. The sabbath - is keeping those in check. 
+						- That I actually like, it makes reason, and it's doable to stand from the point of Ego and say to those both either I won't be your slave or tyrant.
+					- **a Breather**
+						- I'm under a big pressure and stress. Constantly. And obviously it doesn't work well with consistency. So taking a breather, slowing things down and detaching from them - is good as well. Because you can't slow it down if you won't detach from it. 
+						- That also resonates with me. 
+					- **Picking up the tails**
+						- Don't know if it's right saying. But idea is that almost always I have accumulated auxiliary tasks. If I don't address those - they grow and become PIA just by being in a mile long wall of tasks. 
+						- That does not feel very holy. But, again - "approachable and doable". 
+						- You have a day where you in kinda half-relaxed state make the next week easier. Again. If I spend the whole day on these - then yeah, that's unholy for sure. But an afternoon or something? 
+						- So - makes sense. Because it still serves the higher purpose. Opposite thing would be to work flat out the whole day or indulge. I can't like pray for the whole day or meet "family" or whatever. So yeah. Not ideal - but very good and is subordinate to higher good. 
+					- **a Movie**
+						- I don't have the same response as with porn/youtube/sweets. If I can afford a pizza (or not) and watch a good movie with some analysis, so it's not just purely unconscious - it feels like a good way to spend a Sunday.
+						- Bookmarks is a good idea to have weak-interruption things to revisit during analysis to not forget.
+							- `P` to set, `H` to manage. 
+					- **The Dream Analysis**
+						- Maybe? If I feel to do it.
+					- **Weekly report/journal entry**
+						- That's a good one. Really good one. 
+						- Acknowledgment, basically. What I did right, what I did wrong. What I did at all. How I spend the week. Review videos. Re-read journaling. Extract insights. Stuff like that. I also had some thoughts somewhere in the `@system` folder I guess. 
+						- Why it makes sense? Because I don't do it much. And look at where it brought us. Maybe bad productivity comes from this. Like if I would spend an hour or two on this, every week - maybe I'd start to develop sense of me as a community of people spanned across the time? So if I want to jerk off, it's less likely to become "the problem for future me". Or work avoidance. 
+						- *"maybe what I did for the week is enough?"*
+					- **Aiming higher. Visions?**
+						- Peterson raised this point. Like doing it for an hour a week beats the hell out of never doing it. I never do it. So maybe I should start? 
+						- It also can be integrated into weekly report. 
+						- Ritualize it. 
+						- Why? - non of other ideas to do on the Sunday is this way of explicitly interactive with something much higher than you usually interact with. 
+					- **Read fiction**
+						- Dune is edgy. Not sure about it. Because the story in those overviews is all over the place and it's not officially finished. But there's so much fiction books Peterson recommends - and then also other respectable people's recommendations. Like there's no shortage of the good fiction for the foreseeable future. 
+					- **Just sleep more and stay in bed longer**
+						- Not in guilt of "I don't want to work", but like open windows, bring light and fresh air, and just thank God for the day. 
+					- **Haircut?**
+						- It's usually a bit disruptive on working days. Sunday is perfect for these kind of things.
+					- **Change sheets**
+						- More for the unconscious than the real need. 
+					- **Wash clothes**
+						- Low effort takes like 10 minutes of time for the whole thing. Avoids piling up a mountain. 
+			- **Unusual**
+				- They raised this point. It was kinda interesting. To like do on the Sunday that you're not doing everyday. I don't have much to do. So it means I don't have much to not do) But still worth a shot. 
+			- **Avoid the work**
+				- I guess I'll have to do some of it. Because I'm in a bit of vulnerable spot, and I get anxious if I either don't work or don't fall into the unconscious state where I don't care about the future. 
+			- **Move all of suggestions into weekly journaling template**
+				- So when you start it - all is there. Pick what is closer to the heart and do it. 
+- ###### 09:06
+	- Automated reconnect for reolink cam. Their weird bug makes it drift away from real time. Progressively. Now hopefully won't have to do it anymore. It'll toggle firewall rule that will cause reolink app to drop connection and then reconnect. RTSP stream is not an option either, because it's laggy for some reason. 
 - ###### 07:30
 	- Good productivity here. Really good. Joyful and engaging. Overcame tiredness and hunger which means it's a real deal. 
 	- Going to eat though. 
