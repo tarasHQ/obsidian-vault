@@ -21,6 +21,32 @@ OVERVIEW_FOR_VIDEO
 ![[_attachments/Dec-18th-Fri-20261219112448917000.avif|403]]
 ==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 03:29
+	- **The Flows**
+		- I'm still a bit "meh" with those llm flows I developed. It seems like this discuss tool approach turned out to be much more interactive. Flows were kinda overlapping I guess? Or maybe too tedious for me to handle in this current vulnerable state? 
+		- Like I need to increase capacity to deal with the Chaos, so I can be able to work for longer with less visible progress and much more delayed reward.
+- ###### 03:26
+	- **Getting a bit tense in the neck**
+		-  That DIY rest is insanely helpful. Because now I don't have to slide down to rest head/neck. And it makes it uncomfortable to slide down. Which means that also I'm not taking "indulgence pose", so I'm not as inclined to indulgence. Minor improvements though. But still miles better than nothing.
+		- Though only now I caught that idea that current ergonomics actually helped a fair bit to not take that "lying down" position in the chair as often as I did. 
+- ###### 02:29
+	- Good idea to sync chapters with a note in the journal in that recordings app. After I marked it up - it adds a subsection to overview. So I can be more granular in chapters on youtube and also at the same time overview of the journal will have blocks the day consisted of. But then it overlaps with scheduling. So it's not clear. And I can use ticktick or gcal api instead. So then schedule becomes SSOT. 
+- ###### 01:49
+	- Vision is weird. From phone? Like as if high contrast is more cognitively requiring. 
+- ###### 01:41
+	- Toilet break with a bit of shorts. Didn't know what other productive thing I can do. 
+	- But that idea to link my "urge" to play with the need to work - is kinda interesting. Resonates a lot. Like what if - if I want to have joy in work I need to sacrifice getting joy from cheap indulgence, so then I get both work and joy. 
+	- That screenshot above is also kinda useful. Like it allows me to have a very weak connection to that state of overindulgence. But at least it's there, and it's a connection. 
+- ###### 01:02
+	- **Playing with cat**
+		- Seems like when I want to play with cat - is exactly the manifestation of the spirit of play. Which, as porn or games are, maybe can also be an indicator of some state of mind? 
+		- Like what if I can play with cat - I have the inner capacity to play in work? 
+- ###### 00:47
+	- Getting bored. So youtube indulgence comes to mind. A bit of gaming too. But yeah, at this point it's just blind trust. 
+	- **Illusion of the blind trust/faith**
+		- That's a nuance. Because it's not what it says it is. Blind faith isn't just believing that indulgence is bad. It's not in that at all. Something else at play here. I have to have faith in me not taking that direction. It's similar to "we don't negotiate with the terrorist". 
+		- That's where the blind faith is. Like just try to not even think or consider e.g. "oh today is the sunday so I can relax" or something like that. Faith is in saying NO and believing it's the right answer. 
+		- Though that's borders inner tyranny. But if I will be honest with myself - I will know when it's time to genuinely rest. 
 - ###### 00:36
 	- **Indulgence**
 		- I just have to blindly trust that it's bad when urges arrive. Because reality is that those urges have a point - I need pain relief, I need to fall into animalistic unconscious and just forget about the future. 

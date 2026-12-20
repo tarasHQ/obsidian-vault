@@ -4,6 +4,7 @@
 		"frontmatter":{}
 	},
 	"nodes":[
+		{"id":"68b2d0a2ef4a870d","type":"group","x":-600,"y":-377,"width":540,"height":657,"color":"3"},
 		{"id":"fe5a953ab6c80959","type":"group","x":-540,"y":-280,"width":440,"height":520,"color":"#535e2c"},
 		{"id":"63c8b23cb929cbaf","type":"group","x":500,"y":-280,"width":440,"height":520,"color":"5"},
 		{"id":"7bf458fc1f975433","type":"group","x":-20,"y":-280,"width":440,"height":420,"color":"5"},
@@ -33,7 +34,7 @@
 		{
 			"id":"e49a864e385eb597",
 			"type":"text",
-			"text":"### Fitness\n- Exercising & Cold Shower",
+			"text":"### Fitness\n- Exercising & Cold Shower\n- Weight loss",
 			"styleAttributes":{
 				"border":null,
 				"textAlign":"center"
@@ -67,16 +68,6 @@
 			"height":60
 		},
 		{
-			"id":"7952d41b7daa01be",
-			"type":"text",
-			"text":"## Getting Public",
-			"styleAttributes":{"textAlign":"center"},
-			"x":500,
-			"y":-340,
-			"width":440,
-			"height":60
-		},
-		{
 			"id":"ba6000454dd254c0",
 			"type":"text",
 			"text":"### The Search",
@@ -101,6 +92,29 @@
 			"y":0,
 			"width":360,
 			"height":100
+		},
+		{
+			"id":"4f02d6edcb808a8e",
+			"type":"text",
+			"text":"### The Comments",
+			"styleAttributes":{
+				"border":null,
+				"textAlign":"center"
+			},
+			"x":20,
+			"y":-130,
+			"width":360,
+			"height":100
+		},
+		{
+			"id":"7952d41b7daa01be",
+			"type":"text",
+			"text":"## Getting Public",
+			"styleAttributes":{"textAlign":"center"},
+			"x":500,
+			"y":-340,
+			"width":440,
+			"height":60
 		},
 		{
 			"id":"22552a6210597fbc",
@@ -137,19 +151,6 @@
 				"textAlign":"center"
 			},
 			"x":540,
-			"y":-130,
-			"width":360,
-			"height":100
-		},
-		{
-			"id":"4f02d6edcb808a8e",
-			"type":"text",
-			"text":"### The Comments",
-			"styleAttributes":{
-				"border":null,
-				"textAlign":"center"
-			},
-			"x":20,
 			"y":-130,
 			"width":360,
 			"height":100
