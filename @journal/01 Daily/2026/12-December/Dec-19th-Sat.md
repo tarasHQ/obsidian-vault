@@ -10,15 +10,19 @@ journal-date: 2026-12-19
 
 ## OVERVIEW
 %%Block to easily skim through journal entries and remember/identify which day it is based on key things that happened%%
-OVERVIEW_FOR_VIDEO
+First day that is good. Not great. But if I'll have the rest of my life with days like this - I will be grateful. 
 
 ---
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
-![[_attachments/Dec-18th-Fri-20261219112448917000.avif|403]]
+![[../../_attachments/Dec-18th-Fri-20261219112448917000.avif|403]]
 ==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 11:48
+	- Another reduction of friction. Two night scenes. Switched based on idle. Want to record sleeping. There may be some useful patterns there. But if I'm writing dreams or something - want that "bed monitor" to take priority on the screen. Now they'll automatically switch based on 240sec idle timeout. Win-win. 
+- ###### 11:12
+	- That screenshot above definitely has some power. For. Sure.
 - ###### 10:09
 	- **Watching Exodus is a dialog**
 		- I feel weird if I have to do socially inacceptable things behind the table talking with other people. Like pulling underwear down. Picking my nose. Itch an ear, if that's correct way of saying. "Relocating" balls from an uncomfortable position. 
