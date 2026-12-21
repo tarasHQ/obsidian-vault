@@ -10,32 +10,6 @@ journal-date: 2026-12-20
 ---
 
 ```meta-bind-button
-label: Remove Morning Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### MORNING CHECKLIST
-    - [ ] Air out the room %%lower oxygen levels and may affect you, triphasic breathing if you're cold%%
-    - [ ] Day scene
-    - [ ] Check webcam (exposure)
-    - [ ] Check IP cam (quality, delay)
-        - [ ] Reconnect to reset delay
-        - [ ] Disable sleep blur
-    - [ ] Check all elements are present on the canvas
-    - [ ] Check TickTick schedule 
-        - [ ] correct day, scheduled, scaled
-        - [ ] red "now" line is there
-    - [ ] Start stager timer
-    - Obsidian
-        - [ ] Reload.
-        - [ ] Fill Context block.
-        - [ ] Split down. Have ~10 lines of time log.
-
-```meta-bind-button
 label: Remove Night Checklist
 style: default
 icon: trash-2
@@ -76,8 +50,26 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 ![[../../_attachments/Dec-18th-Fri-20261219112448917000.avif|402]]
-==🟡A bit bigger text size on second monitor==
+==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 09:09
+	- What can I do? Another day fucked up by indulgence. 
+	- What can I do? 
+	- It's just a minor setback happens - and I'm just done, because I go straight to the negative branch of the future. 
+	- And again. I could've read some books. Even play some games. Anything would be better than this BS of just wasting time watching random shit. 
+- ###### 05:08
+	- ==That's bad. Seems like my project gets really dead really fast== No hope at all. To overwhelming. Basically start to think too much about that path where I live while getting is good, and then just off myself. Not yet want to go that path, but it seems like chances that it may be forced upon me - is much higher than I anticipated. 
+- ###### 02:08
+	- **Indulgence report**
+		- Yeah.... Porn with youtube. Youtube I would say the worst. Because of all that vibe coding ai hype train. It made me remember how far I'm. And also slow. Like people vibecode "working" things, when I spend a lot of time on much smaller tasks. Shame. But what you gonna do. 
+		- I still believe my project has a chance, and my approach has some advantages. But still... 
+		- What triggered this? Well, podcast. It was about nothing. Just wasted time, urge came, and here I am. 
+		- At times like this I'm thankful for being poor. If I had money, like if I would've been able to afford a pizza or something, on daily basis - I would've been fucked. Royally fucked. 
+		- I don't know if it's self control... there's no fight at moments like this. Just no meaning to have a fight. 
+		- Now I have to figure out how to come back to the light side. 
+- ###### 00:07
+	- Watching podcast. Don't now... doesn't feel good. Like it would be better to be working? Because like it's irrelevant. Interesting. But irrelevant. 
+	- Porn comes to mind as well. 
 - ###### 21:40
 	- So... Sunday. 
 	- Don't remember dreams, though there was strong aftertaste, which I can't define really. Got woken up early. Slept like what, 5-6 hours? 
