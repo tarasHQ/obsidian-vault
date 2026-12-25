@@ -8,37 +8,6 @@ journal-date: 2026-12-24
 ```
 
 ---
-
-```meta-bind-button
-label: Remove Night Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### NIGHT CHECKLIST
-	- [ ] Check audio delay to webcam
-	- [ ] Check TickTick schedule (correct day, scheduled)
-	- [ ] Set time of next sleep for stager timer.
-	- Obsidian
-		- [ ] Write overview of the current day
-		- [ ] Create journal for the next day
-		- [ ] Make sure all day's reflections are linked artifacts
-		- [ ] Delete Dream Analysis block if empty
-		- [ ] Delete other blocks if empty
-	- [ ] Night scene
-	- [ ] Check IP cam (quality, delay)
-		- [ ] Enable sleep blur
-	- [ ] monitor OFF (seems like keeping on makes him die faster)
-	- Cat
-		- [ ] Clean up cat's litter box
-		- [ ] Food + plate is in my room at the shelf 
-			%%(to feed right away and not be distracted by her)%%
-	- [ ] Make sure there's tomorrow's food out of the freezer.
-
----
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
 ## OVERVIEW
@@ -47,16 +16,51 @@ OVERVIEW_FOR_VIDEO
 
 ---
 
-## CREATED ARTIFACTS
-- 
-
----
-
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 ![[../../_attachments/Dec-18th-Fri-20261219112448917000.avif|402]]
 ==🟡REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER. REMEMBER.==
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 16:36
+	- Watched harry potter series. Not bad. But compared to original... And yeah... series... 15 minutes of a movie is stretched into an hour of episode 1. God willing, will watch a movie towards the end of the next day... Feels like there's something coded in it, which may be helpful to me. 
+- ###### 15:40
+	- With all this spirit of holydays - I feel how I become resentful and bitter. As that Scrooge guy from a movie. Because I will be alone during all of this. So yeah... And it's mostly of my doing. So it's a nice self-sustaining little loop of resentment I have going on. 
+- ###### 13:32
+	- **On work**
+		- It's frustrating. Time after time it's like that. But I have strong feeling that it's on purpose. Like my psyche places me in this position where only way out is through, not around it. And one can't learn it - if there's no necessity and suffering which force to do so. 
+		- I mean I have to learn to control this shit. But I just don't know how. In those military bootcamps you have lots of people that put lots of pressure on you to not make you quit. 
+- ###### 13:27
+	- **Second thoughts on a gift to my dad**
+		- Have constant second thoughts on that gift for dad. But I just try to keep faith, that I made the decision when my state of mind was good. And now, after I wasted the whole damn day - my state of mind is not good, so sense of meaning is hijacked hence second thoughts. 
+		- Because now sense of meaning say - cancel gift, call him, tell him you want to transfer money to his card and ask for a number. He'll likely decline that. And then I'll have those money for myself. And even if he'll accept it - it'll be safer than a gift. 
+		- Doesn't matter how I think he'll accept it. Or how it'll turn out. This was from the unconscious while psyche was oriented towards higher good. That's why it's must be done. 
+- ###### 12:23
+	- removed last 2-3 hours of recording. Privacy thing. Nothing good happened. Indulging. Youtube and a pizza. 
+- ###### 10:23
+	- **Not feeling like working**
+		- Only thing I can't lock in - it doesn't matter how I feel when I need to work. 
+		- I just can't commit to this... 
+- ###### 04:53
+	- Man this shit sucks me right back in. You give it an inch - it takes a mile. 
+- ###### 03:32
+	- ==**Writing down overwhelming thoughts is good**==
+		- I was overwhelmed by those. Wrote them down - now I'm not. But again. Thought about rendering task - now it's not "too much", now it's "I don't know". And for that issue - porn comes to mind. 
+		- I can't write it down, because I don't know what to write down. I don't even know what I don't know. 
+- ###### 02:55
+	- Thank God managed to stop. Won't be able to later in the day. 
+	- **What to do?**
+		- About that next step thing. It's easy with simple task. With work though? I have a few UI features pending. I have code refactor pending. I have to rewrite rendering flow to utilize 2 decoders on my GPU instead of doing it with one. And also figure out if it's better to render in split frame workflow or just use 2 workers that use a decoder for each one. Or is it encoder on gpu? Don't know. Also there's decoding of frames from initial video files, and I don't know if it makes sense to use gpu's cuda cores to decode those. Oh, and there's also ssd resource usage and ramdisk. I don't know how to approach those as well, because right now I'm copying files from recording PC to my ramdisk. But then I don't have enough space for temp files from rendering. Those create separate timelapse, separate "normal-speed" replay, separate re-encoded audio to avoid issues during skimming, and then all of that joined into another single file. Also, at the same time I want to raise quality of those videos. So files would be bigger. So usage of ramdisk would be limited since I have ~15-20 free gigs. And at best I'll have videos of that size, though it may be even bigger if I have days when I don't sleep for 20+ hours. So I also need to figure out whether I should use ram disk at all. I have a few ssd drives. Probably would be better to do it raw. But also I'm not sure I'll get that much quality improvement if I double file size, so I need to check that as well. Especially on second encoding pass. 
+		- So yeah. All of that is in my head, there's a lot of unknowns. Like I don't know if I can reliably use SMB network drive or it'll cause some issues, since recording pc connected through a cheap switch. There's also audio drift issues. Seems like every split in obs has audio delayed by 47ms. So if join all files - by the end of it I have around second of audio drift. Which is a bit meh, considering I spend so much effort to at least have webcam with audio in sync. Reolink is a bit unclear though. Probably need a restart of PC to see if task I created will work. 
+		- But, as I wrote it out - it got easier to think about this, weirdly enough.
+		- I’m not overwhelmed anymore. I think I need to keep things modular. Start from rendering. When that’s done - figure out file’s location. I think that using secondary drive would be the best, if a day is 20gb, then it’s 60gb written for the whole thing or 22tb per year. 
+			- another pro of not using ram disk is that I can work on my things in parallel, so time of processing video won’t affect me much and I would be able to add more things later. So video could render for hours without like paralyzing pc. 
+		- Also will make hard drives shareable but only input folder, not all drives, and workflow will automatically backup completed videos.
+	- **Coffee with butter & upset stomach**
+		- That's probably one more reason to move to tea with butter. Randomly coffee with butter makes GI too active. Painfully so. Distracting. 
+- ###### 02:25
+	- **Pain**
+		- Today would be a good test of my ideas. Got that "nerve pain" from problems with lower back. Radiates into left leg. Hard to not notice it. Games urges really strong, as well as youtube ones. 
+		- The thing is, even writing about them - makes makes them stronger. Much stronger. I didn't want to do those really. Now I really want to. Maybe timer? 
 - ###### 02:17
 	- **Relationship with my father = relationship with God**
 		- From Exodus lectures. Makes a lot of sense. Maybe that's what dreams have been pointing out? 
