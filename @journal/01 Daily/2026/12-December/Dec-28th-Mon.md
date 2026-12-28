@@ -55,9 +55,11 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- ###### 12:55
-	- **📽️HP and the Deathly Hallows Part 1**
-		- 
+- ###### 16:40
+	- More indulgence. Youtube + sweets.
+	- Worst thing - I only could've "indulge" in it because I was distracted by youtube. Sweets were awful. Same for crisps. Wouldn't eat even 1/5 of what I ate if it wasn't for youtube. Thankfully, I'm avoiding highly dopaminergic videos/shorts. For now. 
+	- But sweets are just mind-boggling. If I would compare them to usual "healthy" meal - latter wins always. It's just much much better. Tastier. More nourishing. No extreme sugar-peak consequences. And so on. 
+	- But for some reason... well... Don't even want to think about it. 
 - ###### 12:42
 	- So yeah. As expected. Sweets, youtube then porn. 
 	- Loss of meaning. Don't care. Sleepy. Relaxed. A bit of headache. 
