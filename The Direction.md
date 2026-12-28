@@ -6,4 +6,3 @@
 | First bad draft of learning system | Finetunning       | 3. The Crossroads         |     |     |
 |     Exercising & Cold showers      |                   |                           |     |     |
 |            Weight loss             |                   |                           |     |     |
-

@@ -34,7 +34,7 @@ so left sidebar should be narrowER than 200px hardcoded script limit */
 /* Popout window has smaller font (popout is used at 1080p window) */
 body.is-popout-window {
     /* Note content */
-    --font-text-size: 14px !important;
+    --font-text-size: 15px !important;
 
     /* Interface */
     --font-ui-smaller: 9px !important;
