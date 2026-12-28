@@ -55,10 +55,12 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
-- ###### 10:59
+- ###### 12:55
 	- **📽️HP and the Deathly Hallows Part 1**
-		- It only takes in that which makes it stronger
-			- 
+		- 
+- ###### 12:42
+	- So yeah. As expected. Sweets, youtube then porn. 
+	- Loss of meaning. Don't care. Sleepy. Relaxed. A bit of headache. 
 - ###### 10:08
 	- Did a bit of cleaning. I'm getting really hungry. To the mild jerkiness of movement. 
 - ###### 09:08
