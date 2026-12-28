@@ -55,6 +55,51 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+- ###### 18:12
+	- **📽️HP and the Deathly Hallows 1/2**
+		- **Aftertaste**
+			- Didn't tear up. Although I did every time somewhere on the ending scenes. 
+			- Don't feel that painful longing after breaking up with the characters. 
+			- Although feel a bit empty. Like "now what?". 
+			- Feel meaningful though. I want to drop indulgence. Throw a bit of sweets I have left into the trash. Make sure I can spend the next day properly. 
+				- Easy to say though, after belly full of sweets, watching movies/youtube for the whole day and jerking off. 
+		- Don't have much to say though. I don't know. 
+		- **Harry's death**
+			- Well, there's an idea that to fight the evil within - one must willingly die to be reborn. Well, part of one could die. But with the great evil - so much has to die, that it's indistinguishable from the death of the whole. 
+		- I don't know... it seems like not much of such related symbolic meaning was added into the story. Or maybe there's not much beyond what I covered in the Half-Blood Prince reflection. 
+		- **Words & Magic**
+			- Dumbledors "Words are our most inexhaustible source of magic". They can do magic without words. But it seems like words make the casted magic much stronger. 
+			- Maybe my quietness makes me weaker? Like yeah, I observer recently that words are stronger, that's why I started to pray before "normal meals" by saying the prayer, not thinking it. 
+			- I also remember the idea when me speaking during work makes it a bit more engaging and meaningful. 
+			- There's also Mesopotamian's Marduk with having eyes around the head and speaking magic words, whom was elected as the God over all gods. 
+		- **Not everything can/should be rationalized**
+			- I had these thoughts watching Exodus seminars. Now the same is with these movies. Why? Because of Jung's 4 Functions. It says there's 4 ways how people can live through their life. Intellectualizing - is not the way, but a way. 
+			- So by analyzing such great pieces of art - I must not forget, that this analysis can't be exhaustive. Movies speak to feeling/intuition functions as well. 
+			- Why I don't feel longing? Maybe because I got the message? You long if there's something left between you and the thing you long. 
+			- Will that change my life? I would like it to be true, although I doubt it. 
+		- **Voldemort's death**
+			- I was compassionate for him. Because I identified with both Harry AND Tom. When "the dark lord" died - I didn't feel like victorious or happy. 
+			- I think it's because of the idea that the Devil is intended by God as beneficial adversary. Without pressure - it's impossible to become a strong human being. Without the devil - there will be no strong and admirable people. 
+		- There were also a bunch of other minor ideas. Like Dumbledore saying that just because "it's happening in your head doesn't make it less real" which kinda says that a story and art is more real than real, because it abstracts essence of some part of reality. But I don't want to chew on these, because I'm sleepy a bit, and I'll just repeat what I said/know. 
+		- **Sexualization of female characters**
+			- I love how they approached it in HP movies. Hermione and a few other girls - are basically man's Anima representation. Which in its undeveloped forms very easily can lead to sexual desire circuitry. And, to be honest, I fucking hate it.
+			- It's humiliating to seek sexual characteristics with my vision. And HP movies, well, last 2-3 movies I mean, did a good job of making female characters feminine, but not sexualized. I appreciate it for once. 
+			- Because you're what you're experience. If outer femininity is sexual - then the Anima is undeveloped sexual object as well, which is bad. Not to mention that it's just simply compassionate to girls/women. I won't go further than that cuz it'll get political at some point. 
+		- **Conclusion**
+			- The will for full commitment is the result of watching Harry Potter's movies. 
+			- That will exists, I assume, because it gave me a few concepts (beyond non-conceptualizable meaning/hope). 
+				- Warrior(or Hero) & Sage relationship. 
+				- Decisions are the objects (objective things, real or even hyper-real).
+				- Self-destructive thoughts/actions should be perceived as the evil within. 
+			- But I can only pray and hope, that unconscious work was done as well, and these movie will allow me to start a proper life. Although it's very unlikely...
+		- **Opposition**
+			- So easy to say it under the full satiation - but how will I act tomorrow? Where sweets are in the trash. There's no movies to watch. And loads of work to do.
+	- **What now?**
+		- I want to trim my hair. Scalp gets oily too fast. Partially because of sweets-insulin thing. But also I guess temperature? Or something? 
+		- Wash dishes. 
+		- Prepare for the next day. You're too foggy/distracted/all over the place/sleepy to work. But you can make the next day easier. 
+		- It's just... there will be moments, like today in the morning, where I willingly asked for sweets while knowing that it won't end good. And I don't know how to remember this. 
+		- How to remember to keep fighting. To invoke the Warrior when shit gets tough. That's discouraging. It seems like when I was integrated into the society - there was intrinsic and autonomous source of meaning that sustained me through setbacks/failures/challenges. There's none for my current way of living. So at some point perception shifts - and then I don't care about warrior, sage, meaning, etc. That's the biggest issue
 - ###### 16:40
 	- More indulgence. Youtube + sweets.
 	- Worst thing - I only could've "indulge" in it because I was distracted by youtube. Sweets were awful. Same for crisps. Wouldn't eat even 1/5 of what I ate if it wasn't for youtube. Thankfully, I'm avoiding highly dopaminergic videos/shorts. For now. 
