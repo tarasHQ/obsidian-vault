@@ -18,7 +18,7 @@ Supposed to be full commitment. Ended up just "one more" day. Full of struggle, 
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
-`BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+`BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes, journal-what-now]`
 - ###### 04:33 | MEANING:🟡 | PRIDE:🤷‍♂️
 	- Got a bit of speed towards the end. Produced some meaning. Not much, but I'll take it. 
 - ###### 03:40

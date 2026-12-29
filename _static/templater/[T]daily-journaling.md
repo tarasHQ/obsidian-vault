@@ -76,7 +76,7 @@ OVERVIEW_FOR_VIDEO
 
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
-`BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes]`
+`BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes, journal-what-now]`
 - 
 
 ---
