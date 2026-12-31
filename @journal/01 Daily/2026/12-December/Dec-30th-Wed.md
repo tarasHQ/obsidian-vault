@@ -87,12 +87,4 @@ OVERVIEW_FOR_VIDEO
 
 ## DREAMS
 %%Don't fix errors to make it low-friction%%
-
-- ### Dream #1 - NAME
-	- 
-- ### Dream #2 - NAME
-	- 
-- ### Dream #3 - NAME
-	- 
-- ### Dream #4 - NAME
-	- 
+None remembered good enough to include. I start to think that I need some kind of sub 30 minutes analysis of at least one dream, because otherwise it may be not useful for the brain, of no importance, hence poor memory.
