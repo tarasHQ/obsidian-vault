@@ -8,37 +8,6 @@ journal-date: 2026-12-31
 ```
 
 ---
-
-```meta-bind-button
-label: Remove Night Checklist
-style: default
-icon: trash-2
-cssStyle: "height: 22px; min-height: 0; padding: 0 6px; font-size: 11px; line-height: 1; gap: 4px;"
-action:
-  type: js
-  file: _static/scripts/meta-bind/journal-remove-checklist.js
-```
-- ##### NIGHT CHECKLIST
-	- [ ] Check audio delay to webcam
-	- [ ] Check TickTick schedule (correct day, scheduled)
-	- [ ] Set time of next sleep for stager timer.
-	- Obsidian
-		- [ ] Write overview of the current day
-		- [ ] Create journal for the next day
-		- [ ] Make sure all day's reflections are linked artifacts
-		- [ ] Delete Dream Analysis block if empty
-		- [ ] Delete other blocks if empty
-	- [ ] Night scene
-	- [ ] Check IP cam (quality, delay)
-		- [ ] Enable sleep blur
-	- [ ] monitor OFF (seems like keeping on makes him die faster)
-	- Cat
-		- [ ] Clean up cat's litter box
-		- [ ] Food + plate is in my room at the shelf 
-			%%(to feed right away and not be distracted by her)%%
-	- [ ] Make sure there's tomorrow's food out of the freezer.
-
----
 %%[[../../../../_static/templater/[T]daily-journaling|Daily Journal Template]]%%
 
 ## OVERVIEW
@@ -50,6 +19,23 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes, journal-what-now]`
+- ###### 23:00
+	- Refactor is done. Shower. Reading. Sleep. Thankful to God for this day. 
+	- But I should understand, that it has almost no influence on the next day. The war starts from the beginning. Hopefully I will manage to win that war
+- ###### 22:40
+	- Yeah... refactor got a bit weak. Turns out it mostly wasn't as bad as I thought. Although in some places it was. So now I have withdrawal of meaning. But it's easy to just push through in a good faith. 
+- ###### 21:32
+	- Watched usual Traust and Anoana combo. Felt like a right thing to do. Maybe to add some strong emotions for this day. To remember it. Man I hope I won't fuck this up like tomorrow. Temptations will still try to deceive me. I'm far from being done. But If I manage to fight them. To remember that I have agency. To be humble and honest with myself. To look low enough. Then I get things that are much better than indulgence. I can't even comprehend how much it's better. Especially because that indulgence is highly dopaminergic. Which means anticipation and fantasy that comes with it - is like 80% of indulgence's pleasure. Act itself is kinda depressing because of how it brings me to reality of pleasure, since delusional fantasy takes majority of it. 
+	- Also curious if that porn dream had anything with how this day went. Dream was first one. And a day like today - I sure as hell don't remember similar ones in like 2-3 months, or maybe even longer. 
+- ###### 20:25
+	- **🍴Meal Report**
+		- 320g of meat, 115g of bread, 50g of sauces, 20ml of olive oil.
+		- After such kind of work - wasn't too much at all. Hit the spot very precisely. 
+	- **Was all that work worth it?**
+		- Yup. When I enter a room - I'm happy. That's why it was worth it. I don't have to squeeze through besides my bed to get to PC or away from it. I don't want to walk-work in like 3-4 steps of space. And all those surfaces - it's just PIA to clean. No surfaces - no PIA) 
+		- So all in all - I'm satisfied with it. Probably will move back one piece of furniture, into another corner. Besides that - it's perfect. As good as it gets. 
+	- **Now what?**
+		- Surprisingly enough - want to work for a bit. I doubt I'll handle multiple hours. Especially with this back pain. But I'll work till I can. Then a shower. Maybe will change sheets. Not likely. But well... And then a good sleep after a good day. 
 - ###### 20:00
 	- Done. With 4 hours to spare. Shower then meal, or meal then shower? I would say latter. Shower then sleep.
 	- Back pain though is insane. Like 6/10. Worth it though...
