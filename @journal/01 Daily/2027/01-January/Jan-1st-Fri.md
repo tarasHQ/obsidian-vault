@@ -81,6 +81,75 @@ OVERVIEW_FOR_VIDEO
 ## TIME LOG
 [[../../../_capturing/ideas|capture ideas]]
 `BUTTON[journal-remove-last-entry, journal-time, journal-meaning, journal-complexes, journal-what-now]`
+- ###### 13:34
+	- **I don't know**
+		- Another fight? Like I have to spend 90% of energy for 10% of effort on my project? I just can't push beyond that. 
+		- It's simple. My perception has changed. I don't see the project as important. Like nothing I have to do - I see as important. 
+		- Don't want to watch porn. There's a fantasy for youtube though. Sweets too. It doesn't stop. 
+		- And I start to get ideas that I need to visit oversaturation by indulgence, because it seems like only that gives me at least some push to work. Otherwise...
+		- Like right now - I just don't care about my projects. If their code would be irrecoverably corrupted - I won't even shed a tear. 
+		- With such perception - how in the hell can I work on it? 
+		- Now porn is there too. Not from lust. Just kinda stays in mind on anticipation fantasy. 
+	- **What if it's simple "withdrawal"?**
+		- Like can it be that I just have purely neurochemical issue, that after recent indulgence binge just craves for more? 
+		- When I initially worked on my LLM project - I was indulging like mad, but still was working. Well. That doesn't "debunk" that idea. Yeah... I want it to be wrong. 
+		- Is it really as simple as that? This complex just wants me to indulge, and the most reliable way to do it - is through suffering. 
+		- So what can I do? 
+		- Why I didn't have it yesterday? 
+			- What if I did? Just instead of staring at a wall - I started to disassemble furniture? 
+		- So easy to say that without wasting that life fire on porn - it can be used for something creative and productive. Now here I am. With urge for porn - don't want to do anything with that energy but waste it no porn. Voluntarily. 
+		- But I think it's not about the porn. That libido just iterates through the usual indulgence to see what sticks. 
+	- **See it as an evil side of you**
+		- Well... but it's deceptive. It says "indulge for an hour, relax, and then we'll work". 
+		- I already ate when I wasn't truly hungry. Ate more than I needed. Fuck... 
+		- Yeah... seems like it's just indulgence. Every road that comes to mind in relation to this state - leads to indulgence. 
+		- ==Sitting in front of PC is the worst for this kind of state of mind. Porn is basically 30 seconds away, as well as youtube==
+		- I guess all I can do - is to just wait it out...
+- ###### 13:15
+	- **🍴Meal Report**
+		- 315g of meat, 115g of bread (+50g later), 50g of sauce, 15ml of olive oil.
+- ###### 11:21
+	- It's so hard to fight against that pressure. You lost in life already. So just relax, indulge, then die.
+	- The issue is that I kinda like to compete. Although I grown up without any resilience for setbacks. Or well. My whole life is a damn "setback", so maybe there's resilience, I'm just past its capacity? 
+	- **I have agency NOW**
+		- Ok. I'm fucked. It's a fact. Then go buy a gun and kill yourself. Why won't you? Maybe because there's something to you that still aims up? 
+		- You're inferior to your peers. Ok, you have a million dollars on your bank account NOW. Will that fix current attitude? No. Because it's not real. It's some complex. That probable wants to indulge. 
+		- You want to get sweets. Ok. Imagine you have them. As you did for years. Where that will lead you? Youtube. Porn. Work will be meaningless. 
+		- You understand that it's pride talking? You don't want to be equal - you need superiority. 
+		- I just want to indulge sweets + a movie my choice of poison right now. It'll inevitably lead to porn and youtube though. 
+		- Damn this complex. It's crushing. Because there's tension. Because something fights it. Otherwise I would just do it. 
+		- Why I don't do it? 
+		- **Response**
+			- Because I don't believe there's redemption for me. You have to finish this recordings app. Which is like a damn war on every step. Then you have to figure out scheduling, weight loss and exercising. Which is tough as well. After all of that - there's like 10x harder thing - taras.life project. Which may just fly above everyone's head and end up being born dead. After I'll try to make it public. Like do you understand, that this whole thing getting people's attention - is a damn miracle in and of itself. And then on top of it - you need 10x bigger miracle to somehow, God knows how, finish the main project. And then you need another miracle, 100x bigger than previous one - to make that project profitable. And only then - the reason why you're sad now - can be solved. 
+		- Is it money? - hell yeah it's money. How the hell can you grow up otherwise? 
+		- Nah. It's not only that. It's an adventure. Money sustain it. But they don't give meaning. 
+		- Nah again. It's not that. It's a complex. It wants to indulge. I'm like 5 minutes from crying. Sadness is huge. 
+		- **Agency**
+			- Complex brought me to my knees. This is a perfect place to be, for indulgence. Neck pain. Radiating toothache. Awful weather. Sadness. Hopelessness. All of it - seems like is there just to make me indulge. Why? I think that because of bread. 
+			- It's simple. You're either in control or not. Eating a bread because of the dream's aftertaste isn't "in control". If you show weakness once - then it'll be exploited. And I knew it. 
+			- Now is the exploitation part. And it's torturous because I'm crucified between opposites. 
+			- Idea is that if I make a decision to not indulge today - then it should disappear. 
+			- And that's the thing - I want to indulge today. Order food. Watch a movie. It even promises that "we'll do it in a controlled manner"
+			- That path is possible for people with ordinary life. I'm fucked, it's not ordinary. Hence I don't believe there's such thing as a "controlled manner". Because I crave it. I crave it like mad. This is exactly what Peterson means by fixing the wrong life by giving up what you value the most. 
+			- I'm gripping for indulgence as if my life depends on it. And I definitely do not want to give it up. 
+		- **Is it extraordinary?**
+			- What if everyone is fucked in a some way? What if you're not "special"? Food is indulgence. Watching Exodus seminars is indulgence. Playing with my cat is indulgence. Reflecting here, sometimes, is/feels like indulgence. You're moderating it already. Good days happens because you're moderating it. Bad days happen because it's not moderated. Simple as that. 
+			- Fuck, I can't type anymore. Tired of it.
+- ###### 10:39
+	- **Dad's Friend**
+		- Got audio message from him. Happy new year and so on. He has a son, a bit younger than me. But it feels damn awful. He's a good guy, has a good job, plans to buy a car, has a girl or wife(?). And then me. A year older - piss-poor with absolutely nothing going on. 
+		- And yeah. I "renamed an app". What a great achievement... 
+- ###### 10:07
+	- "Timepress"... it has something to it. Don't want to spend a day on picking names) So I'll use that. 
+- ###### 09:48
+	- LifeRecs is stupid name for that video processing app. I'll start with that. Simple. Shines forth with meaning. 
+	- Wanted to listen to music. Decided not to. Seems like that's indulgence of "make things even better"-kind. Stems from indulging in bread. I don't need much to trigger that machine of indulgence) 
+		- If I sing or hum -  that's probably a good indicator that I have enough meaning to work without music. To not waste that circuitry before the time I actually need it. 
+- ###### 09:45
+	- Indulged in bread. Around 60g. Didn't have to. It was false hunger. But decided that I can. For whatever reason. Curiously enough - I wasn't discouraged before. Now I am. Now I don't want to work. Seemingly minor act probably played a big role. So now instead of meaningfulness I have to remember about agency and figure out how to get back on track. 
+- ###### 09:21
+	- So, sent "happy new year" to a few those who I wanted to. Although this ritual feels a bit weird, dishonest, don't like it much. But also know that it's kinda like "I remember you" message, which can be useful for someone, knowing that lots of people remember you. That touches social instinct, which is pretty deep. So yeah, not doing it feels worse. 
+	- Now back to routine. 
 - ###### 09:11
 	- Yeah, I'm definitely feeling it now. Still worth it though)
 
